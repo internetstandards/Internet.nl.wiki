@@ -9,4 +9,4 @@ De content op Internet.nl heeft het Markdown-formaat (.md). De content moet vold
 * Voor een beschrijving van deze toegestande extra syntax-elementen zie: https://github.com/trentm/python-markdown2/wiki/Extras
 
 **Teksteditor**
-De texteditor (in de code en wiki) op Github ondersteunt Markdown. Er kan ook gebruik worden gemaakt van een andere Markdown-editor zoals https://stackedit.io/
+* De texteditor (in de code en wiki) op Github ondersteunt Markdown. Er kan ook gebruik worden gemaakt van een andere Markdown-editor zoals https://stackedit.io/
