@@ -1,1 +1,0 @@
-# Websitetest toelichting resultaten DNSSEC
