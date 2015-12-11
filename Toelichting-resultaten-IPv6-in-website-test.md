@@ -1,7 +1,4 @@
-# Gedetailleerde rapportage website test
-Voer de website-test uit en klik op ‘Naar de gedetailleerde rapportage’. Je kunt dan per onderdeel (IPv6, DNSSEC en TLS) op detailniveau bekijken wat er goed gaat (groen) en wat niet (rood). Per regel kun je meer informatie opvragen.
-
-## Toegankelijkheid vanaf moderne internet-adressen (IPv6)
+## Toelichting resultaten IPv6 in website-test
 
 ### Positieve resultaten (Groen)
 
@@ -17,7 +14,7 @@ Een webserver is een computer die permanent verbonden is met het internet. Bezoe
 Met een AAAA-record kun je een (sub)domeinnaam laten verwijzen naar een IPv6 IP-adres. Dus als je hostingprovider naast IPv4 ook ondersteuning biedt voor IPv6, dan is hun webserver voorzien van een IPv6-adres.
 
 #### de webserver is bereikbaar via IPv6
-### de websites op IPv4 en IPv6 lijken overeen te komen
+#### de websites op IPv4 en IPv6 lijken overeen te komen
 
 ***
 ### Negatieve resulaten (Rood)
