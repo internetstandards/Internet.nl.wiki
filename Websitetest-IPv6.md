@@ -1,8 +1,6 @@
 # Website-test IPv6
 
-##Algemeen
-
-### Hoe werkt de test?
+## Hoe werkt de test?
 1. Vul een domeinnaam in op de thuispagina naast 'Test website:' en druk op enter.
 2. Er worden drie testen uitgevoerd:
   * toegankelijkheid vanaf moderne internet-adressen (IPv6)
@@ -12,6 +10,7 @@
 4. Klik op 'Naar de gedetailleerde rapportage' voor detailresultatsen
 5. Door op de witte balken te klikken kan je per onderdeel (IPv6, DNSSEC en TLS) op detailniveau bekijken wat er goed gaat (groen) en wat niet (rood).
 
+## Achtergrond
 ### Wat is IPv6?
 Elk op internet aangesloten apparaat heeft een uniek IP-adres nodig. Het aantal IPv4-adressen raakt echter op. Met de langere IPv6-adressen hebben we weer een vrijwel onuitputtelijke voorraad IP-adressen tot onze beschikking. Door het gebruik van IPv6 kan internet gewoon doorgroeien. IPv6 is de opvolger van IPv4. 
 
