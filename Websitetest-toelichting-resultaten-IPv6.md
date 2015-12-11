@@ -17,9 +17,11 @@ Een webserver is een computer die permanent verbonden is met het internet. Bezoe
 
 > alle nameservers (NS) zijn van een IPv6-adres voorzien
 
-
+TBD
 
 > alle name-servers (NS) met een IPv6-adres zijn ook via IPv6 te benaderen
+
+TBD
 
 #### Webserver
 
