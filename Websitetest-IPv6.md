@@ -1,6 +1,6 @@
 # Websitetest IPv6
 
-## 2. Achtergrond
+## 1. Achtergrond
 ### Wat is IPv6?
 Elk op internet aangesloten apparaat heeft een uniek IP-adres nodig. Het aantal IPv4-adressen raakt echter op. Met de langere IPv6-adressen hebben we weer een vrijwel onuitputtelijke voorraad IP-adressen tot onze beschikking. Door het gebruik van IPv6 kan internet gewoon doorgroeien. IPv6 is de opvolger van IPv4. 
 
@@ -10,8 +10,8 @@ Een nameserver of domeinnaamserver is een computer op internet die domeinnamen v
 ### Wat is een webserver?
 Een webserver is een computer die permanent verbonden is met het internet. Bezoek je een website, dan raadpleeg je in feite een webserver waarop bestanden, afbeeldingen of webpagina’s staan. Als je je eigen computer als webserver inricht moet deze 24 uur per dag aanstaan zodat je website altijd bereikbaar is voor bezoekers. In de praktijk worden de meeste websites ondergebracht bij een hosting- of internetprovider, die de zorg voor de webserver op zich neemt.
 
-## 3. Toelichting gedetailleerde resultaten
-### Positieve resultaten (groen)
+## 2. Toelichting gedetailleerde resultaten
+### 2.1 Positieve resultaten (groen)
 
 #### Nameservers
 
@@ -39,7 +39,7 @@ TBD
 
 ***
 
-### Negatieve resulaten (rood)
+### 2.2 Negatieve resulaten (rood)
 
 #### Nameservers
 
