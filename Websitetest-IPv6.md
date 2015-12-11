@@ -1,4 +1,4 @@
-# Website-test IPv6
+# Websitetest IPv6
 
 ## Hoe werkt de test?
 1. Vul een domeinnaam in op de thuispagina naast 'Test website:' en druk op enter.
