@@ -1,6 +1,9 @@
 ## Toelichting resultaten IPv6 in website-test
 
-### Positieve resultaten (Groen)
+[Positieve resultaten (groen)](https://github.com/NLnetLabs/InternetNL/wiki/Toelichting-resultaten-IPv6-in-website-test#positieve-resultaten-groen)
+[Negatieve resultaten (rood)](https://github.com/NLnetLabs/InternetNL/wiki/Toelichting-resultaten-IPv6-in-website-test/_edit#negatieve-resulaten-rood)
+
+### Positieve resultaten (groen)
 
 #### alle nameservers (NS) zijn van een IPv6-adres voorzien
 Een nameserver of domeinnaamserver is een computer op internet die domeinnamen vertaalt naar nummers (IP-adressen) en omgekeerd. Typ je een domeinnaam in je browser, dan zet een nameserver deze eerst om naar een IP-adres. Daarna wordt je doorgestuurd naar de juiste server met dit IP-adres.
@@ -17,7 +20,7 @@ Met een AAAA-record kun je een (sub)domeinnaam laten verwijzen naar een IPv6 IP-
 #### de websites op IPv4 en IPv6 lijken overeen te komen
 
 ***
-### Negatieve resulaten (Rood)
+### Negatieve resulaten (rood)
 
 #### de webserver heeft geen IPv6-adres (AAAA record)
 Een webserver is een computer die permanent verbonden is met het internet. Bezoek je een website, dan raadpleeg je in feite een webserver waarop bestanden, afbeeldingen of webpagina’s staan. Als je je eigen computer als webserver inricht moet deze 24 uur per dag aanstaan zodat je website altijd bereikbaar is voor bezoekers. In de praktijk worden de meeste websites ondergebracht bij een hosting- of internetprovider, die de zorg voor de webserver op zich neemt.
