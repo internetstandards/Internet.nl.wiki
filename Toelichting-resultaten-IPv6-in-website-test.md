@@ -1,8 +1,5 @@
 ## Toelichting resultaten IPv6 in website-test
 
-[Positieve resultaten (groen)](https://github.com/NLnetLabs/InternetNL/wiki/Toelichting-resultaten-IPv6-in-website-test#positieve-resultaten-groen)
-[Negatieve resultaten (rood)](https://github.com/NLnetLabs/InternetNL/wiki/Toelichting-resultaten-IPv6-in-website-test/_edit#negatieve-resulaten-rood)
-
 ### Positieve resultaten (groen)
 
 #### alle nameservers (NS) zijn van een IPv6-adres voorzien
