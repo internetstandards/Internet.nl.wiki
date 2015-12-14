@@ -58,3 +58,26 @@ TBD
 > alle nameservers (NS) met een IPv6-adres zijn ook via IPv6 te benaderen
 
 TBD
+
+### 2.2 Negatieve resulaten (rood)
+
+#### Onderwerp
+
+> website biedt geen HTTPS aan
+
+TBD
+
+> bepaalde aangeboden cipher-methoden zijn niet veilig (gevolgd door codes zoals 'ECDHE-RSA-RC4-SHA', 'RC4-SHA', 'RC4-MD5')
+
+TBD
+
+> hostname de website komt niet overeen met certificaat: 
+  hostname: domeinnaam.nl 
+  domeinen op het certificaat: '.firstfind.nl', ['.firstfind.nl', 'firstfind.nl'] 
+
+TBD
+
+> geen TLSA record beschikbaar (DANE) 
+
+
+TBD
