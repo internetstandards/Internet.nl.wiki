@@ -11,7 +11,7 @@ Over het internet worden veel gevoelige data verstuurd, en de beveiliging van de
 
 > website biedt HTTPS aan 
 
-TBD
+De ‘s’ in HTTPS staat voor secure. HTTPS staat dus voor: HyperText Transfer Protocol Secure. Je ziet het in een webadres, zoals https://internet.nl. Bij gebruik van HTTPS wordt de data die wordt verstuurd versleuteld. Hierdoor wordt het voor kwaadwillende partijen vrijwel onmogelijk om te weten welke gegevens verstuurd worden. HTTPS wordt voor alle doeleinden gebruikt waar men veilig gegevens wilt versturen, bijvoorbeeld bij webwinkels, telebankieren, webmail of internetapplicaties.
 
 > de “forward secrecy"-instellingen zijn voldoende veilig
 
