@@ -10,7 +10,7 @@
 Per test krijgt je website eerst een voldoende of een onvoldoende.
 4. Klik op 'Naar de gedetailleerde rapportage' voor detailresultaten. Door op de witte balken te klikken kan je per onderdeel (IPv6, DNSSEC en TLS) op detailniveau bekijken wat er goed gaat (groen) en wat niet (rood).
 
-## Wat moet ik doen als een onderdeel een onvoldoende krijgt?
+## Wat moet ik doen bij een onvoldoende?
 Je ziet bijvoorbeeld (één van) de volgende resultaten:
 * Niet/deels toegankelijk vanaf moderne internet-adressen (IPv6)
 * Niet beschermd tegen omleiding naar valse IP_adressen (DNSSEC)
