@@ -14,7 +14,7 @@ Per test krijgt je website eerst een voldoende of een onvoldoende.
 Je ziet bijvoorbeeld (één van) de volgende resultaten:
 * Niet/deels toegankelijk vanaf moderne internet-adressen (IPv6)
 * Niet beschermd tegen omleiding naar valse IP_adressen (DNSSEC)
-* Verbinding niet/onvoldoende beveiligd (TLS)
+* Verbinding niet/onvoldoende beveiligd (TLS)  
 Neem dan contact op met je hostingprovider en geef het onvoldoende testresultaat aan hen door. Zij zijn er verantwoordelijk voor dat de bovengenoemde standaarden goed ingesteld staan. Heeft een webdesigner of –bouwer alles rondom je website geregeld, neem dan met hem of haar contact op. Heb je een eigen webserver dan moet je zelf aan de slag of contact opnemen met je systeembeheerder.
 
 ## Welke partij regelt wat rondom een website?
