@@ -12,7 +12,7 @@ DNS staat voor Domain Name System. Dit systeem vertaalt domeinnamen naar IP-adre
 
 #### DNSSEC
 
-> Beveiligd met DNSSEC. Je registrar (meestal ook je DNS-beheerder) is: <naam hostingprovider> 
+> Beveiligd met DNSSEC. Je registrar (meestal ook je DNS-beheerder) is: [naam hostingprovider] 
 
 TBD
 
@@ -22,6 +22,6 @@ TBD
 
 #### DNSSEC
 
-> Niet beveiligd met DNSSEC. Je registrar (meestal ook je DNS-beheerder) is: <naam hostingprovider> 
+> Niet beveiligd met DNSSEC. Je registrar (meestal ook je DNS-beheerder) is: [naam hostingprovider] 
 
 TBD
