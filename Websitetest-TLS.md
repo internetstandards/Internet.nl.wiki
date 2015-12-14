@@ -31,11 +31,11 @@ TBD
 
 TBD 
 
-> “secure renegotiation” ondersteund
+> 'secure renegotiation' ondersteund
 
 TBD 
 
-> “client-initiated renegotiation” niet toe gestaan
+> 'client-initiated renegotiation' niet toegestaan
 
 TBD 
 
@@ -55,6 +55,6 @@ TBD
 
 TBD
 
-> alle name-servers (NS) met een IPv6-adres zijn ook via IPv6 te benaderen
+> alle nameservers (NS) met een IPv6-adres zijn ook via IPv6 te benaderen
 
 TBD
