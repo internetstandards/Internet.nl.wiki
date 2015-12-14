@@ -69,8 +69,8 @@ TBD
 
 TBD
 
-> hostname de website komt niet overeen met certificaat:
-hostname: domeinnaam.nl
+> hostname de website komt niet overeen met certificaat:  
+hostname: domeinnaam.nl  
 domeinen op het certificaat: '.firstfind.nl', ['.firstfind.nl', 'firstfind.nl'] 
 
 TBD
