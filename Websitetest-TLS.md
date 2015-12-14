@@ -9,7 +9,7 @@ Over het internet worden veel gevoelige data verstuurd, en de beveiliging van de
 ## 2. Toelichting gedetailleerde resultaten
 ### 2.1 Positieve resultaten (groen)
 
-#### Nameservers
+#### kopje
 
 > website biedt HTTPS aan 
 
