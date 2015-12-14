@@ -6,3 +6,55 @@ Over het internet worden veel gevoelige data verstuurd, en de beveiliging van de
 
 ### Wat is ...?
 
+## 2. Toelichting gedetailleerde resultaten
+### 2.1 Positieve resultaten (groen)
+
+#### Nameservers
+
+> website biedt HTTPS aan 
+
+TBD
+
+> de “forward secrecy"-instellingen zijn voldoende veilig
+
+TBD
+
+> alle aangeboden cipher-methoden zijn voldoende veilig
+
+TBD
+
+> verbinding alleen mogelijk voor voldoende veilige TLS-versies
+
+TBD 
+
+>TLS-compressie niet toegestaan
+
+TBD 
+
+> “secure renegotiation” ondersteund
+
+TBD 
+
+> “client-initiated renegotiation” niet toe gestaan
+
+TBD 
+
+> de certificaat-keten is compleet en ondertekend door een vertrouwde root CA
+
+TBD 
+
+> de publieke sleutels in de certificaten zijn voldoende lang
+
+TBD 
+
+> alle certificaten zijn ondertekend met een voldoende veilige hash-methode
+
+TBD
+
+> hostname van website komt overeen met certificaat
+
+TBD
+
+> alle name-servers (NS) met een IPv6-adres zijn ook via IPv6 te benaderen
+
+TBD
