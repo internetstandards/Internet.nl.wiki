@@ -10,8 +10,10 @@ Een nameserver of domeinnaamserver is een computer op internet die domeinnamen v
 ### Wat is een webserver?
 Een webserver is een computer die permanent verbonden is met het internet. Bezoek je een website, dan raadpleeg je in feite een webserver waarop bestanden, afbeeldingen of webpagina’s staan. Als je je eigen computer als webserver inricht moet deze 24 uur per dag aanstaan zodat je website altijd bereikbaar is voor bezoekers. In de praktijk worden de meeste websites ondergebracht bij een hosting- of internetprovider, die de zorg voor de webserver op zich neemt.
 
-## 2. Toelichting gedetailleerde resultaten
-### 2.1 Positieve resultaten (groen)
+## 2. Wie kan IPv6 voor mij regelen?
+
+## 3. Toelichting gedetailleerde resultaten
+### 3.1 Positieve resultaten (groen)
 
 #### Nameservers
 
@@ -39,7 +41,7 @@ TBD
 
 ***
 
-### 2.2 Negatieve resulaten (rood)
+### 3.2 Negatieve resulaten (rood)
 
 #### Nameservers
 
