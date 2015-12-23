@@ -27,4 +27,4 @@ Toelichting: De domeinnaam is ondertekend met DNSSEC. Daardoor kan de gebruiker 
 
 > Niet beveiligd met DNSSEC. Je registrar (meestal ook je DNS-beheerder) is: [naam registrar] 
 
-Toelichting: De domeinnaam is NIET ondertekend met DNSSEC. Daardoor kan de gebruiker (bijv. website-bezoeker of e-mailverstuurder) de echtheid van de DNS-informatie NIET controleren. De gebruiker kan misleid worden naar een 'vals' internetadres (IP-adres).
+Toelichting: De domeinnaam is NIET ondertekend met DNSSEC. Daardoor kan de gebruiker (bijv. website-bezoeker of e-mailverstuurder) de echtheid van de DNS-informatie NIET controleren. Verzenders van berichten naar dit adres zijn nu niet beschermd tegen aflevering bij een valse brievenbus. Ontvangers van berichten van dit adres weten nu niet zeker dat de echtheidskenmerken en bijbehorende aanwijzingen om te controleren of een bericht vervalst is en hoe hiermee om te gaan echt zijn.
