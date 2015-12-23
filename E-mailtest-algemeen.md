@@ -12,6 +12,7 @@ Je ziet bijvoorbeeld (één van) de volgende resultaten:
 * Niet beschermd tegen valse DNS-informatie (DNSSEC)
 * Niet/deels beschermd tegen mail-vervalsing (DKIM/SPF/DMARC)
 * Geen/onvoldoende beveiligde verbinding mogelijk (STARTTLS)  
+
 Neem dan contact op met je mailprovider en geef het onvoldoende testresultaat aan hen door. Zij zijn er verantwoordelijk voor dat de bovengenoemde standaarden goed ingesteld staan. Heeft een internetspecialist alles rondom je e-mail geregeld, neem dan met hem of haar contact op. Heb je een eigen mailserver dan moet je zelf aan de slag of contact opnemen met je systeembeheerder.
 
 #### Wat heb ik aan de gedetailleerde rapportage?
