@@ -6,7 +6,7 @@
 6. Waarom gaan jullie niet rechtstreeks in gesprek met de hosting- en mailproviders?  
 7. Wie zitten er achter Platform Internetstandaarden?  
 
-### Wat en van wie is internet.nl?
+#### Wat en van wie is internet.nl?
 Internet.nl is een initiatief van het Platform Internetstandaarden, een samenwerkingsverband met partijen uit de internetgemeenschap en de Nederlandse overheid. Op deze website kun je eenvoudig checken of je internet up-to-date is. Gebruiken jouw internetverbinding, e-mail en website wel moderne, veilige internetstandaarden? En als dat niet zo is, wat kun je daar aan doen?
 
 ### Wat zijn internetstandaarden?
