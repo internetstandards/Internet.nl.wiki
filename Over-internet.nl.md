@@ -1,11 +1,10 @@
-Over internet.nl 
-1. Wat en van wie is internet.nl?
-2. Wat zijn internetstandaarden?
-3. Waarom is het belangrijk om up-to-date te zijn?
-4. Loopt Nederland niet voorop met de nieuwe standaarden?
-5. Wie is verantwoordelijk voor de nieuwe internetstandaarden?
-6. Waarom gaan jullie niet rechtstreeks in gesprek met de hosting- en mailproviders?
-7. Wie zitten er achter Platform Internetstandaarden?
+1. Wat en van wie is internet.nl?  
+2. Wat zijn internetstandaarden?  
+3. Waarom is het belangrijk om up-to-date te zijn?  
+4. Loopt Nederland niet voorop met de nieuwe standaarden?  
+5. Wie is verantwoordelijk voor de nieuwe internetstandaarden?  
+6. Waarom gaan jullie niet rechtstreeks in gesprek met de hosting- en mailproviders?  
+7. Wie zitten er achter Platform Internetstandaarden?  
 
 1.	Wat en van wie is internet.nl?
 Internet.nl is een initiatief van het Platform Internetstandaarden, een samenwerkingsverband met partijen uit de internetgemeenschap en de Nederlandse overheid. Op deze website kun je eenvoudig checken of je internet up-to-date is. Gebruiken jouw internetverbinding, e-mail en website wel moderne, veilige internetstandaarden? En als dat niet zo is, wat kun je daar aan doen?
