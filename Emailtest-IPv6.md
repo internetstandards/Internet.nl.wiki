@@ -20,4 +20,11 @@ TBD
 
 TBD
 
+### 3.2. Negatieve resultaten (rood)
+
+#### Nameservers
+
+> geen van de mail-servers (MX) heeft een IPv6-adres
+
+TBD
 
