@@ -26,17 +26,18 @@ Dat doen we ook. Tegelijkertijd helpt het enorm als internetgebruikers dit signa
 
 #### 7. Wie zit achter Platform Internetstandaarden?
 De website internet.nl is een initiatief van het Platform Internetstandaarden. Het platform wil het gebruik van moderne internetstandaarden stimuleren en daarmee het internet betrouwbaarder maken voor iedereen. In het Platform Internetstandaarden zitten de volgende organisaties:
-* •	Dutch Hosting Provider Association (DHPA)
-* •	ECP
-* •	Forum Standaardisatie
-* •	Internet Society internationaal
-* •	Internet Society Nederland
-* •	Ministerie van Economische Zaken
-* •	Nationaal Cyber Security Centrum (NCSC)
-* •	NLnet
-* •	RIPE NCC
-* •	SIDN
-* •	SURFnet
+* Dutch Hosting Provider Association (DHPA)
+* ECP
+* Forum Standaardisatie
+* Internet Society internationaal
+* Internet Society Nederland
+* Ministerie van Economische Zaken
+* Nationaal Cyber Security Centrum (NCSC)
+* NLnet
+* RIPE NCC
+* SIDN
+* SURFnet
+
 De technische realisatie van internet.nl is in handen van NLnet Labs.
 
 
