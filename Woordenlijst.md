@@ -21,6 +21,9 @@ Een nameserver of domeinnaamserver is een computer op internet die domeinnamen v
 #### SPF
 Ook het protocol Sender Policy Framework (afgekort SPF) heeft als doel spam te verminderen. SPF controleert of de mailserver die een e-mail wil versturen namens het e-maildomein gerechtigd is om deze e-mail te verzenden. SPF voegt een extra informatieveld toe aan het DNS-record van een domein. In dit record wordt vermeld welke mailservers namens dit domein mail mogen verzenden. Staat een mailserver niet in deze opsomming en verzendt deze toch mail met het betreffende domein als afzender, dan wordt de mail als onrechtmatig beschouwd.
 
+### TLS
+TLS staat voor Transport Layer Security, een encryptieprotocol voor de authenticatie en beveiliging van gegevens die via het internet verzonden worden. TLS is de opvolger van SSL (Secure Sockets Layer). Dankzij TLS kunnen twee partijen, bijvoorbeeld een webserver en een webbrowser, via een onbetrouwbaar netwerk zoals het internet toch veilig gegevens uitwisselen. TLS wordt veelal ingezet om persoonsgegevens van websitebezoekers op een veilige manier te verwerken. 
+
 #### Webserver
 Een webserver is een computer die permanent verbonden is met het internet. Bezoek je een website, dan raadpleeg je in feite een webserver waarop bestanden, afbeeldingen of webpagina’s staan. Als je je eigen computer als webserver inricht moet deze 24 uur per dag aanstaan zodat je website altijd bereikbaar is voor bezoekers. In de praktijk worden de meeste websites ondergebracht bij een hosting- of internetprovider, die de zorg voor de webserver op zich neemt.
 
