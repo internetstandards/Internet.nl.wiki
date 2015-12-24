@@ -12,7 +12,17 @@ DNS staat voor Domain Name System. Dit systeem vertaalt domeinnamen naar IP-adre
 #### DNSSEC
 DNSSEC staat voor Domain Name System Security Extensions. DNSSEC is een uitbreiding op het Domain Name System (DNS), het systeem dat domeinnamen vertaalt naar IP-adressen. DNS is kwetsbaar waardoor een kwaadwillende een domeinnaam kan koppelen aan een ander IP-adres ("DNS spoofing") en zo de bezoeker naar bijvoorbeeld een frauduleuze website leidt. DNSSEC verhelpt een aantal kwetsbaarheden in DNS waardoor de 'bewegwijzering' van het internet veiliger wordt.
 
+#### IPv6
+Elk op internet aangesloten apparaat heeft een uniek IP-adres nodig. Het aantal IPv4-adressen raakt echter op. Met de langere IPv6-adressen hebben we weer een vrijwel onuitputtelijke voorraad IP-adressen tot onze beschikking. Door het gebruik van IPv6 kan internet gewoon doorgroeien. IPv6 is de opvolger van IPv4. 
+
+#### Nameserver
+Een nameserver of domeinnaamserver is een computer op internet die domeinnamen vertaalt naar nummers (IP-adressen) en omgekeerd. Typ je een domeinnaam in je browser, dan zet een nameserver deze eerst om naar een IP-adres. Daarna wordt je doorgestuurd naar de juiste server met dit IP-adres.\
+
 #### SPF
 Ook het protocol Sender Policy Framework (afgekort SPF) heeft als doel spam te verminderen. SPF controleert of de mailserver die een e-mail wil versturen namens het e-maildomein gerechtigd is om deze e-mail te verzenden. SPF voegt een extra informatieveld toe aan het DNS-record van een domein. In dit record wordt vermeld welke mailservers namens dit domein mail mogen verzenden. Staat een mailserver niet in deze opsomming en verzendt deze toch mail met het betreffende domein als afzender, dan wordt de mail als onrechtmatig beschouwd.
+
+#### Webserver
+Een webserver is een computer die permanent verbonden is met het internet. Bezoek je een website, dan raadpleeg je in feite een webserver waarop bestanden, afbeeldingen of webpagina’s staan. Als je je eigen computer als webserver inricht moet deze 24 uur per dag aanstaan zodat je website altijd bereikbaar is voor bezoekers. In de praktijk worden de meeste websites ondergebracht bij een hosting- of internetprovider, die de zorg voor de webserver op zich neemt.
+
 
 
