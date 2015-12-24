@@ -6,6 +6,12 @@ DKIM betekent Domain Keys Identified Mail. Met DKIM kun je e-mailberichten waarm
 #### DMARC
 DMARC staat voor Domain-based Message Authentication, Reporting and Conformance. Met deze standaard geef je bij de ontvangende mailprovider aan dat je SPF en/of DKIM gebruikt. Met DMARC kun je verder als eigenaar van een mail-domein een policy in de DNS publiceren waarin staat aangegeven wat er met berichten moet gebeuren die niet door de DKIM- en/of SPF-controle komen. Bijvoorbeeld (in versimpelde vorm): “als de DKIM-handtekening niet klopt, of als SPF faalt, stop deze mail dan in de spamfolder”.
 
+#### DNS
+DNS staat voor Domain Name System. Dit systeem vertaalt domeinnamen naar IP-adressen en omgekeerd. Achter elke domeinnaam schuilt namelijk een numeriek adres: het IP-adres. Typ je een domeinnaam in je browser, dan wordt deze door een nameserver op internet eerst omgezet naar een IP-adres. Daarna wordt je doorgestuurd naar de juiste server met dit IP-adres. 
+
+#### DNSSEC
+DNSSEC staat voor Domain Name System Security Extensions. DNSSEC is een uitbreiding op het Domain Name System (DNS), het systeem dat domeinnamen vertaalt naar IP-adressen. DNS is kwetsbaar waardoor een kwaadwillende een domeinnaam kan koppelen aan een ander IP-adres ("DNS spoofing") en zo de bezoeker naar bijvoorbeeld een frauduleuze website leidt. DNSSEC verhelpt een aantal kwetsbaarheden in DNS waardoor de 'bewegwijzering' van het internet veiliger wordt.
+
 #### SPF
 Ook het protocol Sender Policy Framework (afgekort SPF) heeft als doel spam te verminderen. SPF controleert of de mailserver die een e-mail wil versturen namens het e-maildomein gerechtigd is om deze e-mail te verzenden. SPF voegt een extra informatieveld toe aan het DNS-record van een domein. In dit record wordt vermeld welke mailservers namens dit domein mail mogen verzenden. Staat een mailserver niet in deze opsomming en verzendt deze toch mail met het betreffende domein als afzender, dan wordt de mail als onrechtmatig beschouwd.
 
