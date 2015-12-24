@@ -1,3 +1,5 @@
+# E-mailtest algemeen
+
 #### Wat gebeurt er tijdens de e-mail-test?
 Er wordt getest of jouw e-mail gebruik maakt van de volgende drie standaarden:  
 * IPv6: de toegankelijkheid van jouw website vanaf moderne internetadressen
