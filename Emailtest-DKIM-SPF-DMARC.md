@@ -2,10 +2,10 @@
 
 ## 1. Achtergrond
 ### Wat is DKIM?
-DKIM betekent Domain Keys Identified Mail. DKIM maakt het mogelijk om e-mail berichten te waarmerken. Hiermee kan de ontvanger controleren of een e-mail écht van de afzender afkomstig is en of het bericht onderweg ongewijzigd is gebleven. DKIM blokkeert een "vervalste" e-mail niet zelf. Het markeert deze enkel als ongeldig, waarna een spamfilter op basis daarvan de e-mail kan blokkeren of als verdacht kan beschouwen. Het gebruik van DKIM helpt dus om spam te bestrijden. Om te voorkomen dat de publieke sleutel (het DKIM-record) kan worden gemanipuleerd, is het aan te raden om de betreffende domeinnaam te beveiligen met DNSSEC.
+DKIM betekent Domain Keys Identified Mail. Met DKIM kun je e-mailberichten waarmerken. De ontvanger kan op die manier controleren of een e-mail écht van de afzender afkomstig is en of het bericht onderweg ongewijzigd is gebleven. DKIM houdt zelf geen spam tegen, maar het markeert deze als ongeldig. Een spamfilter kan vervolgens op basis daarvan de e-mail blokkeren of als verdacht beschouwen. Het gebruik van DKIM helpt dus wel om spam te bestrijden. Het is aan te raden om DKIM te gebruiken in combinatie met DNSSEC, waarmee de betreffende domeinnaam te beveiligd wordt.
 
 ### Wat is SPF?
-Ook het protocol Sender Policy Framework (afgekort SPF) heeft als doel spam te verminderen. SPF controleert of de mailserver die een e-mail wil versturen namens het e-maildomein deze e-mail mag verzenden. Binnen het SPF protocol wordt aan het DNS-record een extra informatieveld van een domein toegevoegd. In dit record wordt vermeld welke mailservers namens dit domein mail mogen verzenden. Staat een mailserver niet in deze opsomming en verzendt deze toch mail met het betreffende domein als afzender, dan wordt de mail als onrechtmatig beschouwd.
+Ook het protocol Sender Policy Framework (afgekort SPF) heeft als doel spam te verminderen. SPF controleert of de mailserver die een e-mail wil versturen namens het e-maildomein gerechtigd is om deze e-mail te verzenden. SPF voegt een extra informatieveld toe aan het DNS-record van een domein. In dit record wordt vermeld welke mailservers namens dit domein mail mogen verzenden. Staat een mailserver niet in deze opsomming en verzendt deze toch mail met het betreffende domein als afzender, dan wordt de mail als onrechtmatig beschouwd.
 
 ### Wat is DMARC?
 
