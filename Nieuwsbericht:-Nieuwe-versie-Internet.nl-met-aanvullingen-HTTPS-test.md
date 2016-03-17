@@ -1,7 +1,6 @@
 # Nieuwe versie Internet.nl met aanvullingen HTTPS-test
 
-**17 maart 2016 - Vanaf vandaag staat er een nieuwe versie van [Internet.nl](https://Internet.nl) online. Deze versie bevat verbeteringen en aanvullingen, met name voor het HTTPS/TLS-onderdeel van de websitetest. 
-Happy testing!**
+**17 maart 2016 - Vanaf vandaag staat er een nieuwe versie van [Internet.nl](https://Internet.nl) online. Deze versie bevat verbeteringen en aanvullingen, met name voor het HTTPS/TLS-onderdeel van de websitetest.**
 
 De meest in het oog springende verbeteringen staan hieronder. 
 
@@ -14,6 +13,8 @@ De meest in het oog springende verbeteringen staan hieronder.
 kan een negatieve invloed hebben op de prestaties van het systeem. Het resultaat van dit testonderdeel komt bij afwijkingen terug als oranje **waarschuwing**.
 5. De website-test van de vorige versie van Internet.nl controleerde al of de content van een **website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit nieuwe testonderdeel weegt **per direct** mee in de score van de website-test.
 6. Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
+
+Happy testing!
 
 **Meer informatie over HTTPS/TLS:**
 * [ICT-Beveiligingsrichtlijnen voor Webapplicaties van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-webapplicaties.html)
