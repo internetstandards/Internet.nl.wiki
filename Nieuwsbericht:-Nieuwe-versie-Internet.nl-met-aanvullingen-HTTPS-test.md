@@ -16,6 +16,9 @@ kan een negatieve invloed hebben op de prestaties van het systeem. Het resultaat
 
 **Happy testing!!!**
 
+
+***
+
 **Meer informatie over HTTPS/TLS:**
 * [ICT-Beveiligingsrichtlijnen voor Webapplicaties van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-webapplicaties.html)
 * [ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html)
