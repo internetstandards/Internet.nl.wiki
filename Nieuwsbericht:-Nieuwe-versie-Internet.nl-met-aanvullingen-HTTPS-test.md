@@ -1,6 +1,7 @@
 # Nieuwe versie Internet.nl met aanvullingen HTTPS-test
 
-**17 maart 2016 - Vanaf vandaag staat er een nieuwe versie van [Internet.nl](https://Internet.nl) online. Deze versie bevat verbeteringen en aanvullingen met name voor het HTTPS/TLS-onderdeel van de websitetest. Happy testing!**
+**17 maart 2016 - Vanaf vandaag staat er een nieuwe versie van [Internet.nl](https://Internet.nl) online. Deze versie bevat verbeteringen en aanvullingen, met name voor het HTTPS/TLS-onderdeel van de websitetest. 
+Happy testing!**
 
 De meest in het oog springende verbeteringen staan hieronder. 
 
