@@ -11,4 +11,4 @@ De meest in het oog springende verbeteringen staan hieronder. Happy testing!
    1. Door HTTP naar HTTPS te 'redirecten'. Dat kan door `http://example.nl` naar `https://example.nl` te laten verwijzen. Het is belangrijk dat om het identieke domeinen gaat omdat een webbrowser alleen een HSTS-policy voor een bepaalde domeinnaam accepteert over een HTTPS-verbinding.
    2. Door alleen HTTPS en geen HTTP te ondersteunen.
 
-* Voor niet bestaande domeinnamen wordt een foutmelding gegeven.
+* Als een gebruiker een **niet-bestaande domeinnamen** intoetst dan wordt een foutmelding gegeven.
