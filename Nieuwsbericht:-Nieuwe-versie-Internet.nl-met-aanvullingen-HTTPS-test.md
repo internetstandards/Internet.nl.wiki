@@ -4,7 +4,7 @@
 
 De meest in het oog springende verbeteringen staan hieronder. 
 
-* Voor websites wordt de **veiligheid van de HTTPS-configuratie zowel over IPV6 als over IPv4** getest. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
+* Voor websites wordt de **veiligheid van de HTTPS-configuratie zowel over IPV6 als over IPv4** getest. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de websitetest.
 * Voor websites wordt ook getest of er een **HSTS-policy** aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test.
 * De website-test controleert nu ook of door websites **HTTPS afgedwongen** wordt. Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test. Het afdwingen kan op twee manieren:
 
