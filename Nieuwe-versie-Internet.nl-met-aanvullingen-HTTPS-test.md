@@ -4,22 +4,17 @@ Vanaf vandaag (17 maart) staat er een nieuwe versie van [Internet.nl](https://In
 
 De meest in het oog springende verbeteringen staan hieronder. Happy testing!
 
-* Voor websites wordt de **veiligheid van de HTTPS-configuratie zowel over IPV6 als over IPv4** getest.
+* Voor websites wordt de **veiligheid van de HTTPS-configuratie zowel over IPV6 als over IPv4** getest. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
 
-Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
-
-* Voor websites wordt ook getest of er een **HSTS-policy** aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. 
-
-> Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test.
+* Voor websites wordt ook getest of er een **HSTS-policy** aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test.
 
 * De website-test controleert nu ook of door websites **HTTPS afgedwongen** wordt. Het afdwingen kan op twee manieren:
 
    1. Door HTTP naar HTTPS te 'redirecten'. Dat kan door `http://example.nl` naar `https://example.nl` te laten verwijzen. Het is belangrijk dat om het identieke domeinen gaat omdat een webbrowser alleen een HSTS-policy voor een bepaalde domeinnaam accepteert over een HTTPS-verbinding.
    2. Door alleen HTTPS en geen HTTP te ondersteunen.
-> Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test.
+Het resultaat van dit testonderdeel komt voorlopig terug als melding en weegt **vanaf juli 2016** mee in de score van de website-test.
 
 * De website-test controleert of er sprake is van HTTP-compressie. Dit kan in sommige gevallen 
-misbruikt worden voor BREACH attack. 
-> Het resultaat van dit testonderdeel komt terug als waarschuwing.
+misbruikt worden voor BREACH attack. Het resultaat van dit testonderdeel komt terug als waarschuwing.
 
 * Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
