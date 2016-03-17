@@ -14,6 +14,6 @@ kan een negatieve invloed hebben op de prestaties van het systeem. Het resultaat
 5. De website-test van de vorige versie van Internet.nl controleerde al of de content van een **website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
 6. Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
 
-**Meer informatie:**
+**Meer informatie over TLS/HTTPS:**
 * [ICT-Beveiligingsrichtlijnen voor Webapplicaties van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-webapplicaties.html)
 * [ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html)
