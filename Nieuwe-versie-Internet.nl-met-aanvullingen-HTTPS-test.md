@@ -1,0 +1,13 @@
+# Nieuwe versie Internet.nl met aanvullingen HTTPS-test
+
+Vanaf vandaag (17 maart) staat er een nieuwe versie van [Internet.nl](https://Internet.nl) online. Deze versie bevat verbeteringen en aanvullingen met name voor het TLS-onderdeel van de website-test. 
+
+De meest in het oog springende verbeteringen zijn:
+
+* De veiligheid van de TLS/HTTPS-configuratie bij website wordt nu zowel over IPV6 als over IPv4 getest. De uitkomst  weegt **per direct** mee in de score van de website-test.
+* Voor websites wordt ook getest of er een HSTS-policy aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. NCSC adviseert om HSTS te gebruiken. Voorlopig wordt een negatief resultaat als waarschuwing gemeld. De uitkomst van deze test weegt **vanaf juli 2016** mee in de score van de website-test.
+* Voor websites wordt ook getest of de website HTTPS afdwingt. Het afdwingen kan op twee wijzen door: 
+1. HTTP naar HTTPS te 'redirecten'.  
+2. Alleen HTTPS en geen HTTP te ondersteunen.
+
+* Foutmelding bij niet bestaand dom
