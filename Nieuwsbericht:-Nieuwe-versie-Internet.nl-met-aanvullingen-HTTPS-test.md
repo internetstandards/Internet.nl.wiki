@@ -11,7 +11,7 @@ De meest in het oog springende verbeteringen staan hieronder.
     2. Door alleen HTTPS en geen HTTP te ondersteunen. Doordat een browser normaal gesproken bij het intoetsen van een domeinnaam een HTTP-verbinding opzet moeten gebruikers bewust `https://www.example.nl` intoetsen om de website te bereiken of daarop als link klikken.
 4. De websitetest controleert in de nieuwe versie of er sprake is van **HTTP-compressie**. Het inschakelen van HTTP-compressie maakt de configuratie kwetsbaar voor de BREACH-aanvalstechniek. Het uitschakelen van HTTP-compressie 
 kan een negatieve invloed hebben op de prestaties van het systeem. Indien HTTP-compressie wordt gedetecteerd dan wordt dat vermeld als **oranje waarschuwing** .
-5. De websitetest van de vorige versie van Internet.nl controleerde al of de **content van een website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **vanaf nu** mee in de score van de website-test.
+5. De websitetest van de vorige versie van Internet.nl controleerde al of de **content van een website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **vanaf nu** mee in de score van de websitetest.
 6. Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
 
 **Happy testing!!!**
