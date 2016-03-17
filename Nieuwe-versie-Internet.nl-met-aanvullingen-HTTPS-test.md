@@ -4,9 +4,9 @@ Vanaf vandaag (17 maart) staat er een nieuwe versie van [Internet.nl](https://In
 
 De meest in het oog springende verbeteringen staan hieronder. Happy testing!
 
-* De veiligheid van de TLS/HTTPS-configuratie bij website wordt nu zowel over IPV6 als over IPv4 getest. De uitkomst  weegt **per direct** mee in de score van de website-test.
-* Voor websites wordt ook getest of er een HSTS-policy aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. NCSC adviseert om HSTS te gebruiken. Voorlopig wordt een negatief resultaat als waarschuwing gemeld. De uitkomst van deze test weegt **vanaf juli 2016** mee in de score van de website-test.
-* Voor websites wordt ook getest of de website HTTPS afdwingt. Het afdwingen kan op twee manieren:
+* De veiligheid van de TLS/HTTPS-configuratie bij websites wordt nu zowel over IPV6 als over IPv4 getest. De uitkomst  weegt **per direct** mee in de score van de website-test.
+* Voor websites wordt ook getest of er een **HSTS-policy** aanwezig is. HSTS zorgt ervoor dat een webbrowser na het eerste bezoek weet dat een website alleen over HTTPS bezocht mag worden. Hiermee kunnen zogeheten man-in-the-middle-aanvallen bijvoorbeeld als gebruik wordt gemaakt van een publieke wifi-hotspot worden voorkomen. NCSC adviseert om HSTS te gebruiken. Voorlopig wordt een negatief resultaat als waarschuwing gemeld. De uitkomst van deze test weegt **vanaf juli 2016** mee in de score van de website-test.
+* De webeite-test controleert nu ook of door websites **HTTPS afgedwongen** wordt. Het afdwingen kan op twee manieren:
 
    1. Door HTTP naar HTTPS te 'redirecten'. Dat kan door `http://example.nl` naar `https://example.nl` te laten verwijzen. Het is belangrijk dat om het identieke domeinen gaat omdat een webbrowser alleen een HSTS-policy voor een bepaalde domeinnaam accepteert over een HTTPS-verbinding.
    2. Door alleen HTTPS en geen HTTP te ondersteunen.
