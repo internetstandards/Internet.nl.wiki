@@ -10,9 +10,9 @@ De meest in het oog springende verbeteringen staan hieronder.
 
    1. Door HTTP naar HTTPS te 'redirecten'. Dat kan door `http://example.nl` naar `https://example.nl` te laten verwijzen. Het is belangrijk dat om het identieke domeinen gaat omdat een webbrowser alleen een HSTS-policy voor een bepaalde domeinnaam accepteert over een HTTPS-verbinding.
    2. Door alleen HTTPS en geen HTTP te ondersteunen.
-* De website-test controleert of er sprake is van HTTP-compressie. Het inschakelen van HTTP-compressie maakt de configuratie kwetsbaar voor de BREACH-aanvalstechniek. Het uitschakelen van HTTP-compressie 
+* De website-test controleert of er sprake is van **HTTP-compressie**. Het inschakelen van HTTP-compressie maakt de configuratie kwetsbaar voor de BREACH-aanvalstechniek. Het uitschakelen van HTTP-compressie 
 kan een negatieve invloed hebben op de prestaties van het systeem. Het resultaat van dit testonderdeel komt terug als waarschuwing.
-* De website-test van de vorige versie van Internet.nl controleerde al of de content van een website gelijk is over IPv6 en IPv4. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
+* De website-test van de vorige versie van Internet.nl controleerde al of de content van een **website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **per direct** mee in de score van de website-test.
 * Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
 
 **Meer informatie:**
