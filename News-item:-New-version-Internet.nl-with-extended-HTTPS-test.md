@@ -1,4 +1,5 @@
 17 March 2016 - As of today a new version of [Internet.nl](https://en.Internet.nl) is available. This new release contains improvements and extensions, especially for the HTTPS/TLS part of the website test.
+Since april last year users executed more than 80.000 tests on en.Interet.nl. Hopefully you like the improvements and you keep on testing and improving your internet. Happy testing!!!
 
 Below we describe the major changes.
 
@@ -7,13 +8,14 @@ Below we describe the major changes.
 * The website test does test whether a HTTPS is enforces for a website. There are two ways to enforce HTTPS that are described below.The result of this test item is displayed as an orange warning in case the HSTS policy is absent. As of July 2016 the result will be part of the score in the website test.
 1. By redirecting HTTPS to HTTPS. This can be done by redirecting https://example.nl to https://example.nl.         It is important that both domain names are identical because a web browser does only accept a HSTS policy for a certain domain when a HTTPS connection is used. If http://example redirects to https://www.example.nl then a HSTS policy normally will not be used by the browser, unless a user explicitly enters https://example.nl or clicks on a  hyperlink with this URL.
 2. By only supporting HTTPS and no HTTP. Because a browser normally uses a HTTP-connection after a user enters a domain name, users should enter https://example.nl to reach the website or click on a hyperlink with this URL.
-* The website test does check whether HTTP compression is used. Enabling HTTP compression does make a website vulnerable for BREACH when no other mitigating measures are taken. Switching off HTTP compression could negatively impact performance.  In case HTTP compression is detected an orange warning text is displayed.
-    De websitetest van de vorige versie van Internet.nl controleerde al of de content van een website gelijk is over IPv6 en IPv4. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt vanaf nu mee in de score van de websitetest.
-    Als een gebruiker een niet-bestaande domeinnaam intoetst dan wordt een foutmelding gegeven.
+* The website test does check whether HTTP compression is used. Enabling HTTP compression does make many websites  vulnerable for BREACH when no other mitigating measures are taken. Switching off HTTP compression could negatively impact performance.  In case HTTP compression is detected an orange warning text is displayed.
+* The website test of the previous version of en.Internet.nl already checked whether the content of a website was similar over IPv6 and Ipv4. The test took into account legitimate differences for example caused by different add banners. In the new version the result of this test item is part of the overall score in the website test. 
+* If a user does enter a non-existing domain name an error message is displayed. 
 
-Happy testing!!!
+Since april last year users executed more than 80.000 tests on en.Interet.nl. Hopefully you like the improvements and you keep on testing and improving your internet. Happy testing!!!
 
-Meer informatie over HTTPS/TLS:
+***
+**More information (in Dutch):**
 
-    ICT-Beveiligingsrichtlijnen voor Webapplicaties van NCSC
-    ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)
+* [ICT-Beveiligingsrichtlijnen voor Webapplicaties van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-webapplicaties.html)
+* [ICT-beveiligingsrichtlijnen voor Transport Layer Security (TLS)](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html)
