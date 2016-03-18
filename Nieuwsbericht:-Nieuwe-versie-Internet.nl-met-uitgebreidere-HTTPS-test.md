@@ -15,8 +15,6 @@ De meest in het oog springende verbeteringen staan hieronder.
 5. De websitetest van de vorige versie van Internet.nl controleerde al of de **content van een website gelijk is over IPv6 en IPv4**. Dit testonderdeel hield ook al rekening met kleine terechte verschillen zoals bijvoorbeeld vanwege verschillende advertenties. Het resultaat van dit testonderdeel weegt **vanaf nu** mee in de score van de websitetest.
 6. Als een gebruiker een **niet-bestaande domeinnaam** intoetst dan wordt een foutmelding gegeven.
 
-**Happy testing!!!**
-
 
 ***
 
