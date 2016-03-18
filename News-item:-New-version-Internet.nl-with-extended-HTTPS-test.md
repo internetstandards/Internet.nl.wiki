@@ -1,4 +1,4 @@
-**New version Internet.nl with extended HTTPS test**
+#New version Internet.nl with extended HTTPS test
 
 **17 March 2016 - As of today a new version of [Internet.nl](https://en.Internet.nl) is available. This new release contains improvements and extensions, especially for the HTTPS/TLS part of the website test.**
 
