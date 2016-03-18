@@ -1,5 +1,5 @@
-17 March 2016 - As of today a new version of [Internet.nl](https://en.Internet.nl) is available. This new release contains improvements and extensions, especially for the HTTPS/TLS part of the website test.
-Since april last year users executed more than 80.000 tests on en.Interet.nl. Hopefully you like the improvements and you keep on testing and improving your internet. Happy testing!!!
+**17 March 2016 - As of today a new version of [Internet.nl](https://en.Internet.nl) is available. This new release contains improvements and extensions, especially for the HTTPS/TLS part of the website test.**
+**Since april last year users executed more than 80.000 tests on en.Interet.nl. Hopefully you like the improvements and you keep on testing and improving your internet. Happy testing!!!**
 
 Below we describe the major changes.
 
@@ -12,7 +12,6 @@ Below we describe the major changes.
 * The website test of the previous version of en.Internet.nl already checked whether the content of a website was similar over IPv6 and Ipv4. The test took into account legitimate differences for example caused by different add banners. In the new version the result of this test item is part of the overall score in the website test. 
 * If a user does enter a non-existing domain name an error message is displayed. 
 
-Since april last year users executed more than 80.000 tests on en.Interet.nl. Hopefully you like the improvements and you keep on testing and improving your internet. Happy testing!!!
 
 ***
 **More information (in Dutch):**
