@@ -13,7 +13,7 @@ Below we describe the major changes.
    2. By only supporting HTTPS and no HTTP. Because a browser normally uses a HTTP-connection after a user enters a domain name, users should enter `https://example.nl` to reach the website or click on a hyperlink with this URL.
 * The website test does check whether **HTTP compression** is used. Enabling HTTP compression does make many websites  vulnerable for BREACH when no other mitigating measures are in place. Switching off HTTP compression could negatively impact performance. In case HTTP compression is detected an **orange warning** is displayed.
 * The website test of the previous version of Internet.nl already checked whether the **content of a website was similar over IPv6 and IPv4**. The test took into account legitimate differences for example caused by different add banners. The result of this test item **from now on** is part of the overall score in the website test. 
-* If a user does enter a **non-existing domain name** an error message is displayed. 
+* If a user does enter a **non-existing domain name** a red error message is displayed. 
 
 
 ***
