@@ -6,10 +6,10 @@
 6. Why don’t you address the access , hosting and email providers directly?
 7. Who are behind the Internet Standards Platform?
 
-1.	What is Internet.nl and who is behind it?
+#### 1. What is Internet.nl and who is behind it?
 The website Internet.nl is an initiative of the Internet Standards Platform, a collaboration of several parties from the internet community and the Dutch government. Internet.nl helps you as a user to check whether your internet is up to date. Do your internet connection, email and website use modern and safe internet standards? And if they don't, what can you do about it?
 
-2.	What are internet standards?
+#### 2. What are internet standards?
 In order to exchange data between computers around the world, we need international agreements on how computers talk to one another — the digital "plugs and sockets" that link everything together. These agreements are called internet standards or internet protocols. An example is SMTP, a well-known protocol for sending email. This technical side of the internet is unvisible and unknown to most users. The consequence is that modern, safe internet standards are implemented too late or not at all.
 
 3.	Why is it important to be up to date?
