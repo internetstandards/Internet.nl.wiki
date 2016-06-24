@@ -25,10 +25,9 @@
 
 
 Achtergrondinformatie:
-* '05 Versleutel communicatie" op p.29 van [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC)
-* [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html)
-* 'TLS-test voor mail' op [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/)
-
+* [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC) onder '05 Versleutel communicatie" op p.29;
+* [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html);
+* [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/) onder 'TLS-test voor mail'.
 
 
 
