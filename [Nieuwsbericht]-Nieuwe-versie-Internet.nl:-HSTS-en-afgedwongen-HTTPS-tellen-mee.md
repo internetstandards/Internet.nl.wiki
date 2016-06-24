@@ -19,9 +19,9 @@
 * In de websitetest wordt nu gecontroleerd of er daadwerkelijk HTTP-verkeer over poort 443 gaat, zodat geen onterechte HTTPS-gerelateerde conclusies worden getrokken als dat niet het geval is.
 
 ## Mailtest
-* Als Internet.nl (o.a. door rate limiting) geen verbinding kan opzetten met een mailserver, dan wordt nu een  melding gegeven met de suggestie het later nog eens te proberen.
+* Als Internet.nl (o.a. door 'rate limiting') geen verbinding kan opzetten met een mailserver, dan wordt nu een  melding gegeven met de suggestie het later nog eens te proberen.
 * Voor het STARTTLS-testonderdeel is 'timeout tuning' gedaan, zodat de test minder snel faalt.
-* Door het aantal connecties te minimaliseren en connecties serieel uit te voeren wordt gepoogd minder snel tegen rate limiting van mailservers aan te lopen.
+* Door het aantal connecties te minimaliseren en connecties serieel uit te voeren wordt gepoogd minder snel tegen 'rate limiting' van mailservers aan te lopen.
 
 
 
