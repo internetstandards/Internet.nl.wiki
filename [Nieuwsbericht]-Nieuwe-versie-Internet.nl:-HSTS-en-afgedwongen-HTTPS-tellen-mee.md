@@ -16,7 +16,7 @@
 * Voor een website telt nu ook mee in de score of deze HTTPS afdwingt door een server redirect (301 of 302) of door alleen HTTPS (en geen HTTP) te doen. Bij afwijken is de melding niet langer 'oranje' maar 'rood'.
 * Bij enkele websites werd er onterecht een melding gegeven dat 'client-initiated renegotiation' was toegestaan. Dit is nu verholpen.
 * Bij websites met een redirect van IPv6/IPv4 naar IPv4-only werd de HSTS-policy over IPv6 onterecht niet gedetecteerd. Dit is opgelost.
-* In de websitetest wordt nu gecontroleerd of er daadwerkelijk HTTP-verkeer over poort 443 gaat, zodat geen HTTPS-gerelateerde conclusies worden getrokken als dat niet het geval is
+* In de websitetest wordt nu gecontroleerd of er daadwerkelijk HTTP-verkeer over poort 443 gaat, zodat geen onterechte HTTPS-gerelateerde conclusies worden getrokken als dat niet het geval is.
 
 ## Mailtest
 * Als Internet.nl (o.a. door rate limiting) geen verbinding kan opzetten met een mailserver, dan wordt nu een  melding gegeven met de suggestie het later nog eens te proberen.
