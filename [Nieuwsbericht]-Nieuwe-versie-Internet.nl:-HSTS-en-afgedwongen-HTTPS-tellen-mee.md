@@ -1,6 +1,6 @@
 # Nieuwe versie Internet.nl: HSTS en afgedwongen HTTPS tellen mee
 
-**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande andere verbeteringen.**
+**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest op [Internet.nl](https://internet.nl). Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande andere verbeteringen.**
 
 ## Generiek
 * De gebruiker kan nu de taal kiezen via een dropdown-menu. Bij een taalwijziging wordt overgesprongen naar de equivalente pagina in de andere taal (als die beschikbaar is) en niet langer naar de homepage.
@@ -22,6 +22,13 @@
 * Als Internet.nl (o.a. door 'rate limiting') geen verbinding kan opzetten met een mailserver, dan wordt nu een  melding gegeven met de suggestie het later nog eens te proberen.
 * Voor het STARTTLS-testonderdeel is 'timeout tuning' gedaan, zodat de test minder snel faalt.
 * Door het aantal connecties te minimaliseren en connecties serieel uit te voeren wordt gepoogd minder snel tegen 'rate limiting' van mailservers aan te lopen.
+
+
+Achtergrondinformatie:
+* '05 Versleutel communicatie" op p.29 van [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC)
+* [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html)
+* 'TLS-test voor mail' op [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/)
+
 
 
 
