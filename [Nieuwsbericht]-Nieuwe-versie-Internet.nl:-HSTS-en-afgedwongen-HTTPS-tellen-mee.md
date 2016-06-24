@@ -7,7 +7,7 @@
 * Vanaf nu is het voldoende als er tenminste evenveel nameservers via IPv6 als via IPv4 beschikbaar zijn, zodat IPv6 niet wordt achtergesteld bij IPv4. Voorheen werd de te strikte eis gehanteerd dat alle namservers via IPv6 beschikbaar moesten zijn. Dit komt zowel in de webitetest als in de mailtest terug.
 
 
-## Verbinding-test
+## Verbindingtest
 * De detectie van een internetprovider is nauwkeuriger en heeft minder vaak time-outs. Dit werkt nu aan de hand van het 'origin AS' en niet langer op basis van de RIPE-database.
 
 
