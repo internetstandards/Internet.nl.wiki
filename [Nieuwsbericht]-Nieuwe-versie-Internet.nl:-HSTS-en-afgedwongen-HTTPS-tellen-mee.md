@@ -8,7 +8,7 @@
 
 
 ## Verbinding-test
-* De detectie van een ISP is nauwkeuriger en heeft minder vaak time-outs. Dit werkt nu aan de hand van het 'origin AS' en niet langer op basis van RIPE-database.
+* De detectie van een internetprovider is nauwkeuriger en heeft minder vaak time-outs. Dit werkt nu aan de hand van het 'origin AS' en niet langer op basis van RIPE-database.
 
 
 ## Websitest
