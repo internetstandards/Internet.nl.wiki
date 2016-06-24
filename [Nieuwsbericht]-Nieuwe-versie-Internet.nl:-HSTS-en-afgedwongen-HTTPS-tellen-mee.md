@@ -15,8 +15,8 @@
 * In de websitetest telt nu ook mee of er een HSTS-policy aanwezig is. Door HSTS 'weet' een webbrowser na het eerste bezoek dat een website alleen via een beveiligde verbinding (HTTPS en niet HTTP) bezocht mag worden. Zogeheten man-in-the-middle-aanvallen kunnen hierdoor worden voorkomen (bijvoorbeeld bij gebruik van publieke wifi-hotspots). Bij afwijken is de melding niet langer 'oranje' maar 'rood'.
 * Voor een website telt nu ook mee in de score of deze HTTPS afdwingt door een server redirect (301 of 302) of door alleen HTTPS (en geen HTTP) te doen. Bij afwijken is de melding niet langer 'oranje' maar 'rood'.
 * Bij enkele websites werd er onterecht een melding gegeven dat 'client-initiated renegotiation' was toegestaan. Dit is nu verholpen.
-* Bij websites die met een redirect van IPv6/IPv4 naar IPv4-only werd de HSTS-policy over IPv6 onterecht niet gedetecteerd. Dit is opgelost.
-* IN de test wordt nu gecontroleerd of er daadwerkelijk HTTP-verkeer over poort 443 gaat, zodat geen HTTPS-gerelateerde conclusies worden getrokken als dat niet het geval is
+* Bij websites met een redirect van IPv6/IPv4 naar IPv4-only werd de HSTS-policy over IPv6 onterecht niet gedetecteerd. Dit is opgelost.
+* In de websitetest wordt nu gecontroleerd of er daadwerkelijk HTTP-verkeer over poort 443 gaat, zodat geen HTTPS-gerelateerde conclusies worden getrokken als dat niet het geval is
 
 ## Mailtest
 * Als Internet.nl (o.a. door rate limiting) geen verbinding kan opzetten met een mailserver, dan wordt nu een  melding gegeven met de suggestie het later nog eens te proberen.
