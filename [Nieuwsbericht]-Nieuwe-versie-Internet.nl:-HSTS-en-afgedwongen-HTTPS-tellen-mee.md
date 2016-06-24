@@ -24,7 +24,7 @@
 * Door het aantal connecties te minimaliseren en connecties serieel uit te voeren wordt gepoogd minder snel tegen 'rate limiting' van mailservers aan te lopen.
 
 
-Achtergrondinformatie:
+## Achtergrondinformatie:
 * [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC) onder '05 Versleutel communicatie" op p.29;
 * [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html);
 * [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/) onder 'TLS-test voor mail'.
