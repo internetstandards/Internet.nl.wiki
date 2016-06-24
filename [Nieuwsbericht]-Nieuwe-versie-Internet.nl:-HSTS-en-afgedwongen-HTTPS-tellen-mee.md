@@ -1,6 +1,6 @@
 # Nieuwe versie Internet.nl: HSTS en afgedwongen HTTPS tellen mee
 
-**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest op [Internet.nl](https://internet.nl). Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande andere verbeteringen.**
+**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest op [Internet.nl](https://internet.nl). Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande verbeteringen.**
 
 ## Generiek
 * De gebruiker kan nu de taal kiezen via een dropdown-menu. Bij een taalwijziging wordt overgesprongen naar de equivalente pagina in de andere taal (als die beschikbaar is) en niet langer naar de homepage.
