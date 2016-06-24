@@ -1,6 +1,6 @@
 # Nieuwe versie Internet.nl: HSTS en afgedwongen HTTPS tellen mee
 
-**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl een aantal andere verbeteringen.**
+**Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande andere verbeteringen.**
 
 ## Generiek
 * Vanaf nu is het voldoende als er tenminste evenveel nameservers via IPv6 als via IPv4 beschikbaar zijn, zodat IPv6 niet wordt achtergesteld bij IPv4. Voorheen werd de te strikte eis gehanteerd dat alle namservers via IPv6 beschikbaar moesten zijn.
