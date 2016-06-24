@@ -4,7 +4,7 @@
 
 ## Generiek
 * Vanaf nu is het voldoende als er tenminste evenveel nameservers via IPv6 als via IPv4 beschikbaar zijn, zodat IPv6 niet wordt achtergesteld bij IPv4. Voorheen werd de te strikte eis gehanteerd dat alle namservers via IPv6 beschikbaar moesten zijn.
-* De gebruiker kan nu de taal kiezen via een dropdown-menu. Bij een taalwijziging wordt overgesprongen naar de equivalent pagina in de andere taal en niet langer naar de homepage.
+* De gebruiker kan nu de taal kiezen via een dropdown-menu. Bij een taalwijziging wordt overgesprongen naar de equivalente pagina in de andere taal (als die beschikbaar is) en niet langer naar de homepage.
 
 
 ## Verbinding-test
