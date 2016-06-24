@@ -3,8 +3,8 @@
 **Vanaf vandaag (24 juni 2016) tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de vorige release aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl de onderstaande andere verbeteringen.**
 
 ## Generiek
-* Vanaf nu is het voldoende als er tenminste evenveel nameservers via IPv6 als via IPv4 beschikbaar zijn, zodat IPv6 niet wordt achtergesteld bij IPv4. Voorheen werd de te strikte eis gehanteerd dat alle namservers via IPv6 beschikbaar moesten zijn.
 * De gebruiker kan nu de taal kiezen via een dropdown-menu. Bij een taalwijziging wordt overgesprongen naar de equivalente pagina in de andere taal (als die beschikbaar is) en niet langer naar de homepage.
+* Vanaf nu is het voldoende als er tenminste evenveel nameservers via IPv6 als via IPv4 beschikbaar zijn, zodat IPv6 niet wordt achtergesteld bij IPv4. Voorheen werd de te strikte eis gehanteerd dat alle namservers via IPv6 beschikbaar moesten zijn. Dit komt zowel in de webitetest als in de mailtest terug.
 
 
 ## Verbinding-test
