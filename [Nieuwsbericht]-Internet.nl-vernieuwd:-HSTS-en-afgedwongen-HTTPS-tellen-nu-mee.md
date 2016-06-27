@@ -22,8 +22,8 @@ De onderstaande verbeteringen zijn doorgevoerd op Internet.nl.
 
 ## Mailtest
 * Als Internet.nl (o.a. door 'rate limiting') geen verbinding kan opzetten met een mailserver, dan krijgen bezoekers nu de suggestie het later nog eens te proberen.
-* Dankzij het beter afstellen van timeouts voor het testonderdeel STARTTLS, faalt de test minder snel
-* Het serieel uitvoeren en minimaliseren van het aantal connecties moet helpen om 'rate limiting' van mailservers te verminderen.
+* Dankzij het beter afstellen van timeouts voor het testonderdeel STARTTLS, faalt de test minder snel en kunnen bepaalde mailservers nu ook zonder probleem getest worden.
+* Het serieel uitvoeren en minimaliseren van het aantal connecties moet helpen om het risico op 'rate limiting' van mailservers te verminderen. Daardoor kunnen bepaalde mailservers nu ook getest worden waarvoor dat eerder onmogelijk was. 
 
 ## Achtergrondinformatie
 * [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC) onder '05 Versleutel communicatie" op p.29;
