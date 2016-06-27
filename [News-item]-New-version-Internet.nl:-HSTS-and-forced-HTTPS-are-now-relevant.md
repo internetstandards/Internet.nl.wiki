@@ -1,6 +1,6 @@
 # New version Internet.nl: HSTS and forced HTTPS are now relevant
 
-Today (June 27, 2016) the Dutch Internet Standard PLatform launches a new version of the website [Internet.nl](https://internet.nl). From now on, 'HSTS' and 'enforced HTTPS' are part of the results of the website test. This was already announced at the [previous version](https://en.internet.nl/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/). In addition to this change, the new version of Internet.nl includes several improvements that make testing faster and more stable.
+Today (June 27, 2016) the Dutch Internet Standard PLatform launches a new version of the website [Internet.nl](https://internet.nl). From now on, 'HSTS' and 'enforced HTTPS' are part of the results of the website test. This was already announced at the [previous release](https://en.internet.nl/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/). In addition to this change, the new version of Internet.nl includes several improvements that make testing faster and more stable.
 
 The following improvements have been made on Internet.nl.
 
