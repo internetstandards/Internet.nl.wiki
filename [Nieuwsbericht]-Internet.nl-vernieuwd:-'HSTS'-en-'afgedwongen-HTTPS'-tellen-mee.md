@@ -1,6 +1,6 @@
 # Internet.nl vernieuwd: 'HSTS' en 'afgedwongen HTTPS' tellen mee
 
-**Vandaag (27 juni 2016) lanceert Platform Internetstandaarden een nieuwe versie van de website [Internet.nl](https://Internet.nl). Vanaf nu tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de [vorige release](https://internet.nl/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/) aangekondigd. Naast deze wijziging bevat de nieuwe versie van Internet.nl diverse verbeteringen die het testen sneller en stabieler maken.**
+**Vandaag (27 juni 2016) lanceert Platform Internetstandaarden een nieuwe versie van de website [Internet.nl](/). Vanaf nu tellen 'HSTS' en 'afgedwongen HTTPS' mee in de score van de websitetest. Dit werd al bij de [vorige release](/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/) aangekondigd. Naast deze wijziging bevat de nieuwe versie van [Internet.nl](/) diverse verbeteringen die het testen sneller en stabieler maken.**
 
 De onderstaande verbeteringen zijn doorgevoerd op Internet.nl.
 
@@ -26,12 +26,6 @@ De onderstaande verbeteringen zijn doorgevoerd op Internet.nl.
 * Het serieel uitvoeren en minimaliseren van het aantal connecties moet helpen om het risico op 'rate limiting' van mailservers te verminderen. Daardoor kunnen bepaalde mailservers nu ook getest worden waarvoor dat eerder onmogelijk was. 
 
 ## Achtergrondinformatie
-* [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC) onder '05 Versleutel communicatie" op p.29;
+* [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](https://www.ncsc.nl/binaries/content/documents/ncsc-nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-webapplicaties/4/ICT%2BBeveiligingsrichtlijnen%2Bvoor%2BWebapplicaties%2B%2B%2BVerdieping%2B%2B%2BPrintversie.pdf) onder '05 Versleutel communicatie' op p.29;
 * [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html);
-* [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/) onder 'TLS-test voor mail'.
-
-
-
-
-
-
+* [TLS - veelgestelde vragen ](/faqs/tls/) onder 'TLS-test voor mail'.
