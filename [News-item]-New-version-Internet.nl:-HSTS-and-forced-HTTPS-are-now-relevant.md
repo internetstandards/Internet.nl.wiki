@@ -8,7 +8,7 @@ Generic
 * The requirement that all name servers must be available over IPv6 has been cancelled. It is sufficient if at least as many name servers are available over IPv6 as there are over IPv4. This applies to both the webite test and the mail test.
 
 ## Connection test
-* The detection of the internet provider is more precise and timeouts are less frequent. 
+* The detection of the internet provider is more precise and timeouts occur less frequent. 
 
 ## Website test
 * The test checks whether there is a HSTS-policy. Thanks to HSTS a web browser will 'know' after the first visit that a website can only be accessed through a secure connection (HTTPS, not HTTP). This can prevent so-called man-in-the-middle attacks, e.g. when using public Wi-Fi. In case of deviations, the message is no longer 'orange' but 'red'.
