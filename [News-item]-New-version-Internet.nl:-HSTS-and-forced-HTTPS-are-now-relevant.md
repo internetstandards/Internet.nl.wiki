@@ -24,6 +24,6 @@ The following improvements have been made on Internet.nl.
 * Running connections serially and minimizing the number of connections should help to reduce the risk of 'rate limiting' of mail servers. Therefore certain mail servers can now be tested which was not possible before.
 
 ## Background information
-* ICT security guidelines for web applications by NCSC-Verdieping under '05 Versleutel communicatie’ on p.29;
-* ICT security guidelines for TLS by NCSC;
-* TLS - frequently asked questions under ‘TLS test for mail’.
+* [ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC - Verdieping](ICT-beveiligingsrichtlijnen voor webapplicaties van NCSC) onder '05 Versleutel communicatie" op p.29 [Dutch];
+* [ICT-beveiligingsrichtlijnen voor TLS van NCSC](https://www.ncsc.nl/actueel/whitepapers/ict-beveiligingsrichtlijnen-voor-transport-layer-security-tls.html) [Dutch];
+* [TLS - veelgestelde vragen ](https://internet.nl/faqs/tls/) onder 'TLS-test voor mail' [Dutch].
