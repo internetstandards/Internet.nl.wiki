@@ -11,8 +11,7 @@ De onderstaande verbeteringen zijn doorgevoerd op Internet.nl.
 
 
 ## Verbindingtest
-* De detectie van een internetprovider is nauwkeuriger en heeft minder vaak time-outs. Dit werkt nu aan de hand van het 'origin AS' en niet langer op basis van de RIPE-database.
-
+* De detectie van een internetprovider is nauwkeuriger en heeft minder vaak time-outs.
 ## Websitest
 * De test checkt of er een HSTS-policy aanwezig is. Door HSTS 'weet' een webbrowser na het eerste bezoek dat een website alleen via een beveiligde verbinding (HTTPS en niet HTTP) bezocht mag worden. Dit kan zogeheten man-in-the-middle-aanvallen voorkomen, zoals bij het gebruik van publieke WiFi. Bij afwijkingen is de melding niet langer 'oranje' maar 'rood'.
 * In de test telt nu mee of de website HTTPS afdwingt door een server redirect (301 of 302) of door alleen HTTPS (en geen HTTP) toe te passen. Bij afwijkingen is de melding niet langer 'oranje' maar 'rood'.
