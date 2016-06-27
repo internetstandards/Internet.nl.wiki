@@ -1,9 +1,10 @@
 # New version Internet.nl: HSTS and forced HTTPS are now relevant
 
-Today (June 27, 2016) we are launching a new version of the website Internet.nl. From now on, 'HSTS’ and ‘enforced HTTPS’ are part of the results of the website test. This was already announced at the previous release. In addition to this change, the new version of Internet.nl includes several improvements that make testing faster and more stable.
+Today (June 27, 2016) the Dutch Internet Standard PLatform launches a new version of the website [Internet.nl](https://internet.nl). From now on, 'HSTS' and 'enforced HTTPS' are part of the results of the website test. This was already announced at the [previous version](https://en.internet.nl/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/). In addition to this change, the new version of Internet.nl includes several improvements that make testing faster and more stable.
 
-## The following improvements have been made on Internet.nl:
-Generic
+The following improvements have been made on Internet.nl.
+
+## Generic
 * The ability to choose a different language from a dropdown menu. Visitors will get the equivalent page in the selected language (if available).
 * The requirement that all name servers must be available over IPv6 has been cancelled. It is sufficient if at least as many name servers are available over IPv6 as there are over IPv4. This applies to both the webite test and the mail test.
 
@@ -11,15 +12,15 @@ Generic
 * The detection of the internet provider is more precise and timeouts occur less frequent. 
 
 ## Website test
-* The test checks whether there is a HSTS-policy. Thanks to HSTS a web browser will 'know' after the first visit that a website can only be accessed through a secure connection (HTTPS, not HTTP). This can prevent so-called man-in-the-middle attacks, e.g. when using public Wi-Fi. In case of deviations, the message is no longer 'orange' but 'red'.
-* The test now checks whether the website forces HTTPS by using a server redirect (301 or 302) or by applying only HTTPS (not HTTP). In case of deviations, the message is no longer 'orange' but 'red'.
-* In the case of some websites, the TLS results incorrectly showed that ‘client-initiated renegotiation' was allowed. This has been solved.
-* In the test results of websites with a redirect from IPv6 / IPv4 to IPv4-only, the HSTS-policy over IPv6 remained incorrectly undetected. This has been solved.
+* The test checks whether a HSTS-policy is available. Through HSTS a web browser will 'know' after the first visit that a website can only be accessed through a secure connection (HTTPS, not HTTP). This can prevent so-called man-in-the-middle attacks, e.g. when using public Wi-Fi. In case of deviations, the message is no longer 'orange' but 'red'.
+* The test now checks whether the website forces HTTPS by using a server redirect (301 or 302) or by applying only HTTPS (and no HTTP). In case of deviations, the message is no longer 'orange' but 'red'.
+* In the case of some websites, the TLS results incorrectly showed that 'client-initiated renegotiation' was allowed. This has been solved.
+* In the test results of websites with a redirect from IPv6/IPv4 to IPv4-only, the HSTS-policy over IPv6 remained incorrectly undetected. This has been solved.
 * The test now checks whether actual HTTP traffic is sent over port 443. If that is not the case, the test will no longer draw incorrect conclusions which are HTTPS-related .
 
 ## Mail test
 * If Internet.nl cannot establish a connection to a mail server (e.g. by 'rate limiting'), visitors will now be asked to try again later.
-* Thanks to the improved adjustment of timeouts, failure of the test part 'STARTTLS' is less likely. Also certain mail servers can now be tested without problems.
+* Thanks to the improved adjustment of timeouts, failure of the test part 'STARTTLS' is less likely. Therefore certain mail servers can now be tested without problems.
 * Running connections serially and minimizing the number of connections should help to reduce the risk of 'rate limiting' of mail servers. Therefore certain mail servers can now be tested which was not possible before.
 
 ## Background information
