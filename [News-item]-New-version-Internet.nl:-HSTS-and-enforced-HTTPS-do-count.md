@@ -1,4 +1,4 @@
-# New version Internet.nl: HSTS and forced HTTPS are now relevant
+# New version Internet.nl: HSTS and enforced HTTPS are now relevant
 
 Today (June 27, 2016) the Dutch Internet Standard PLatform launches a new version of the website [Internet.nl](https://internet.nl). From now on, 'HSTS' and 'enforced HTTPS' are part of the score of the website test. This was already announced at the [previous release](https://en.internet.nl/news/nieuwe-versie-internetnl-met-aanvullingen-https-test/). In addition to this change, the new version of Internet.nl includes several improvements that make testing faster and more stable.
 
@@ -13,7 +13,7 @@ The following improvements have been made on Internet.nl.
 
 ## Website test
 * The test checks whether a HSTS-policy is available. Through HSTS a web browser will 'know' after the first visit that a website can only be accessed through a secure connection (HTTPS, not HTTP). This can prevent so-called man-in-the-middle attacks, e.g. when using public Wi-Fi. In case of deviations, the message is no longer 'orange' but 'red'.
-* The test now checks whether the website forces HTTPS by using a server redirect (301 or 302) or by applying only HTTPS (and no HTTP). In case of deviations, the message is no longer 'orange' but 'red'.
+* The test now checks whether the website enforces HTTPS by using a server redirect (301 or 302) or by applying only HTTPS (and no HTTP). In case of deviations, the message is no longer 'orange' but 'red'.
 * In the case of some websites, the TLS results incorrectly showed that 'client-initiated renegotiation' was allowed. This has been solved.
 * In the test results of websites with a redirect from IPv6/IPv4 to IPv4-only, the HSTS-policy over IPv6 remained incorrectly undetected. This has been solved.
 * The test now checks whether actual HTTP traffic is sent over port 443. If that is not the case, the test will no longer draw incorrect conclusions which are HTTPS-related .
