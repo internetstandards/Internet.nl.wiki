@@ -14,9 +14,9 @@ Stel dat er spam vanaf jouw thuis-aansluiting komt (omdat je besmet bent met een
 ## Koppeling e-mail en domeinaam
 Wat is de oplossing? Mailproviders, zoals [Gmail] (https://support.google.com/mail/answer/81126?hl=nl#authentication) en [MS Office365] (https://technet.microsoft.com/en-us/library/dn720852(v=exchg.150).aspx), willen een via IPv6 ontvangen e-mail ook aan een domeinnaam kunnen koppelen – en niet alleen aan een IPv6-adres. Zo nodig kunnen ze dan e-mails vanaf een bepaalde domeinnaam filteren. De mailproviders stellen de volgende twee eisen die zijn gebaseerd op de best practice ['Policy Issues for Receiving Email in a World with IPv6 Hosts'](https://www.m3aawg.org/sites/default/files/document/M3AAWG_Inbound_IPv6_Policy_Issues-2014-09.pdf) van M³AAWG :
 
-1. E-mailauthenticatie
+**1. E-mailauthenticatie**
 De verzonden mail moet óf de SPF-controle (“mag dit IP-adres mailen voor dit afzenderdomein?”) óf de DKIM-controle (“is deze mail ondertekend met de geldige digitale handtekening van dit afzenderdomein?”) succesvol doorstaan. 
-2. Reverse DNS
+**2. Reverse DNS**
 Het IPv6-adres van de verzendende mailserver moet een via reverse DNS opvraagbare PTR-record (d.w.z. domeinnaam) hebben. Gmail vereist aanvullend dat dit IPv6-adres overeenkomt met het IPv6-adres dat kan worden verkregen via normale (voorwaartse) DNS-omzetting van de domeinnaam uit de PTR-record (d.w.z. Forward-confirmed reverse DNS). 
 
 ### Mail via provider: wat moet je doen?
