@@ -26,5 +26,10 @@ Bent je klant bij een e-mailprovider die IPv6 ondersteunt, dan kun je te maken h
 ### Mail via eigen mailserver: wat moet je doen?
 Als je IPv6 aanzet voor mail en zelf je mailservers draait, dan is er weinig aan de hand qua inkomende mail. Het is uiteraard ook dan verstandig om controles op e-mailauthenticatie en eventueel aanvullend reverse DNS uit te voeren om spam en phishing  te voorkomen. Omdat je zelf aan de knoppen zit, kun je meteen zien wanneer een mail die je via IPv6 ontvangt niet door de controles komt. Voor uitgaande mail is het aan te raden om je mailservers conform bovengenoemde ‘best practice’  in te richten. Anders loop je het risico dat jouw mails over IPv6 niet aankomen.
 
-### Gebruik je IPv4 en nog geen IPv6?
-Ook in het geval van IPv4 is het van belang om in ieder geval e-mailauthenticatie (SPF, DKIM en aanvullend DMARC) op orde te hebben. Deze standaarden helpen ook bij IPv4 om spam en phishing te voorkomen en de afleveringszekerheid van je mail te vergroten. Bovendien toont [Gmail](https://support.google.com/mail/answer/180707?hl=nl) sinds enige tijd aan de gebruiker een vraagteken naast de naam van de afzender als zowel de SPF- als DKIM-check hebben gefaald, ook bij mail over IPv4. En zo'n vraagteken bij je afzendernaam dat wil toch niemand?
+### Gebruik je alleen IPv4 en nog geen IPv6?
+Ook in het geval van IPv4 is het van belang om in ieder geval e-mailauthenticatie (SPF, DKIM en aanvullend DMARC) op orde te hebben. Deze standaarden helpen ook bij IPv4 om spam en phishing te voorkomen en de afleveringszekerheid van je mail te vergroten. 
+Bovendien toont [Gmail](https://support.google.com/mail/answer/180707?hl=nl) sinds enige tijd aan de gebruiker een vraagteken naast de naam van de afzender als zowel de SPF- als DKIM-check hebben gefaald, ook bij mail over IPv4. En zo'n vraagteken bij je afzendernaam dat wil toch niemand? 
+Zorg er daarnaast voor dat je snel ook via een modern IPv6-adres mailt.
+
+### Test via Internet.nl
+In de mailtest op [Internet.nl](https://internet.nl)kan je testen of je mail via IPv6 kan ontvangen en of je voor uitgaande mail SPF-, DKIM-, en DMARC-records hebt gepubliceerd. 
