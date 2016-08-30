@@ -32,4 +32,4 @@ Bovendien toont [Gmail](https://support.google.com/mail/answer/180707?hl=nl) sin
 Zorg er daarnaast voor dat je snel ook via een modern IPv6-adres mailt.
 
 ### Test via Internet.nl
-In de mailtest op [Internet.nl](https://internet.nl)kan je testen of je mail via IPv6 kan ontvangen en of je voor uitgaande mail SPF-, DKIM-, en DMARC-records hebt gepubliceerd. 
+In de mailtest op [Internet.nl](https://internet.nl) kan je eenvoudig testen of je mail via IPv6 kan ontvangen en of je voor uitgaande mail SPF-, DKIM-, en DMARC-records hebt gepubliceerd. 
