@@ -3,7 +3,7 @@
 Mail versturen en ontvangen via IPv6 werkt prima. Verschillende partijen, zoals Gmail, Office365, TransIP, BIT en Internet.nl zelf, doen dat ook al. Toch zijn er een paar zaken waar je op moet letten om te zorgen dat je mail zonder problemen afgeleverd wordt.
 
 ## Aanvullende eisen voor IPv6
-Vergeleken met mail die via IPv4 binnenkomt, stellen verschillende (grote) mailproviders extra eisen aan mail die ze over IPv6 ontvangen. Zie bijvoorbeeld het IPv6-beleid voor Gmail van Google en voor Office365 van Microsoft. Deze aanvullende eisen zorgen ervoor dat de mailproviders kunnen filteren op basis van domeinnaamreputatie in plaats van of naast IP-adresreputatie. Daardoor kunnen ze over IPv6 verstuurde spam en phishing mail beter tegengaan. Bij Gmail staat IPv6-ontvangst overigens standaard aan. Bij Office365 kan Microsoft het nu op verzoek van de klant aanzetten. 
+Vergeleken met mail die via IPv4 binnenkomt, stellen verschillende (grote) mailproviders extra eisen aan mail die ze over IPv6 ontvangen. Deze aanvullende eisen zorgen ervoor dat de mailproviders kunnen filteren op basis van domeinnaamreputatie in plaats van of naast IP-adresreputatie. Daardoor kunnen ze over IPv6 verstuurde spam en phishing mail beter tegengaan. Bij Gmail staat IPv6-ontvangst overigens standaard aan. Bij Office365 kan Microsoft het nu op verzoek van de klant aanzetten. 
 
 ## Meer IP-adressen dan ooit
 Dankzij IPv6 is er een bijna onuitputtelijke voorraad IP-adressen bijgekomen. Dat betekent ook dat er veel meer IP-adressen zijn waarvandaan internetcriminelen spam en phishing mails kunnen versturen. Daardoor heeft het werken met zwarte lijsten ('black lists') – zoals we gewend zijn met IPv4 – bij IPv6-adressen minder zin. We illustreren dit met het volgende voorbeeld.
@@ -11,7 +11,7 @@ Dankzij IPv6 is er een bijna onuitputtelijke voorraad IP-adressen bijgekomen. Da
 ## Blacklisting werkt minder goed
 Stel dat er spam vanaf jouw thuis-aansluiting komt (omdat je besmet bent met een spam botnet zoals Cutwail), dan kan een mailprovider je IPv4-adres snel op een blacklist zetten. Mocht het je nog lukken om een ander IPv4-adres te krijgen, dan wordt dat ook geblacklist. Maar heb je thuis IPv6, dan heb je meestal een subnet met heel veel IPv6-adressen. De spambot kan dan vrijwel eindeloos van adres wisselen en dat jaren volhouden, want in een IPv6-subnet van /64 zitten 18.446.744.073.709.551.616 adressen. Hoewel het mogelijk is om een subnet op een blacklist te zetten, is het niet altijd duidelijk hoe groot een individueel subnet is. De blokkade van een subnet kan al snel als negatief bijeffect hebben dat anderen onbedoeld ook gehinderd worden.
 
-#### Koppeling e-mail en domeinaam
+## Koppeling e-mail en domeinaam
 Wat is de oplossing? Mailproviders, zoals [Gmail] (https://support.google.com/mail/answer/81126?hl=nl#authentication) en [MS Office365] (https://technet.microsoft.com/en-us/library/dn720852(v=exchg.150).aspx), willen een via IPv6 ontvangen e-mail ook aan een domeinnaam kunnen koppelen – en niet alleen aan een IPv6-adres. Zo nodig kunnen ze dan e-mails vanaf een bepaalde domeinnaam filteren. De mailproviders stellen de volgende twee eisen die zijn gebaseerd op de best practice ['Policy Issues for Receiving Email in a World with IPv6 Hosts'](https://www.m3aawg.org/sites/default/files/document/M3AAWG_Inbound_IPv6_Policy_Issues-2014-09.pdf) van M³AAWG :
 
 1. E-mailauthenticatie
