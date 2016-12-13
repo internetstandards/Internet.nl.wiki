@@ -7,10 +7,9 @@ Work-flow concerning issues for InternetNL:
 - Only developers, project managers and steering committee members may create issues;
 - Assignee set by developers;
 - Do not work on issues until:
-- - Assignee has been set to developer;
-- - In case of any significant amount of work, is agreed upon by account holder (Steering committee or NLnet Labs for development on own cost);
+  - Assignee has been set to developer;
+  - In case of any significant amount of work, is agreed upon by account holder (Steering committee or NLnet Labs for development on own cost);
 - Issues that are done in development and have been placed on dev test environment ready to be review are indicated by the on-dev label and contain the right milestone version.  To be closed after agreement of steering committee within two regular meetings.
 - Issues may be reopened by testers, and must be accompanied with the reasoning for opening;
 - Questions are not entered as issues.  As soon as it looks like a change, bug or particularity of the system that is no longer specific to a user then it should immediately be promoted to issues;
 - Language used on site should be English.
-
