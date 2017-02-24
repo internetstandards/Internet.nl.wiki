@@ -10,6 +10,7 @@
 Voor de doorverwijzing wordt dan geen 301 of 302 server redirect gebruikt. Het kan zijn dat Meta Refresh wordt gebruikt. Dat is deprecated en wordt niet door alle browser ondersteund (http://www.redirect-checker.org/can-i-use-meta-refresh.php). Internet.nl ziet dat niet als een correcte manier om van http naar https te upgraden. 
 
 **3. Mijn domein verwijst door direct naar een ander https-domein. Waarom keurt Internet.nl dat niet goed?**
+
 Een domein (zoals example.nl) moet eerst zichzelf upgraden naar HTTPS. Anders heeft HSTS voor dat domein geen werking en is een bezoeker (ook na eerste bezoek) nog kwetsbaar voor MiTM. Veilige doorverwijsvolgordes zijn:
 (1) http://example.nl --> (2) https://example.nl --> (3) https://www.example.nl
 en
