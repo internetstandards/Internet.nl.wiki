@@ -1,5 +1,11 @@
-# FAQ E-mailtest
+# E-mailtest
 **1. Hoe kan het dat Internet.nl geen DKIM detecteert, terwijl ik wel een DKIM-record heb gepubliceerd?**
 
 Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet de DKIM-selector, maar een zogenaamde 'empty non-terminal' DNS-bevraging. Dat de Internet.nl-test een gepubliceerde DKIM-record niet ziet, kan worden veroorzaakt doordat de DNS-servers van de geteste domeinnaam zich niet houden aan de standaard [RFC2308](https://datatracker.ietf.org/doc/rfc2308/). De DNS-servers van de geteste domeinnaam antwoorden in dat geval abusievelijk NXDOMAIN op de 'empty-non-terminal' _domainkey.example.nl in plaats van het correcte NOERROR. Een achterliggende oorzaak kan zijn dat de software op de DNS-server niet geheel actueel is.
+
+# Websitetest
+**1. 
+
+**2. Mijn website heeft een automatische doorverwijzing van HTTP naar HTTPS, maar Internet.nl herkent het niet. Hoe kan dat?
+Voor de doorverwijzing wordt dan geen 301 of 302 server redirect gebruikt. Het kan zijn dat Meta Refresh wordt gebruikt. Dat is deprecated en wordt niet door alle browser ondersteund (http://www.redirect-checker.org/can-i-use-meta-refresh.php). Internet.nl ziet dat niet als een correcte manier om van http naar https te upgraden. 
 
