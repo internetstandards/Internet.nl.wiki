@@ -52,5 +52,15 @@ Ja, ook dan belangrijk en bovendien met de volgende DNS-record eenvoudig in te s
 
 Voor meer detail zie: ["M3AAWG Protecting Parked Domains Best Common Practices (Updated December 2015)"](https://www.m3aawg.org/sites/default/files/m3aawg_parked_domains_bp-2015-12.pdf)
 
+**3. Kan een strikte DMARC-policy e-mails via mailinglists en forwarders stuk maken?**
+Ja, maar behoorlijk wat organisaties doen al p=reject of p=quarantaine zoals hostmaster.dk, google.com, microsoft.com, rabobank.nl, ing.nl etc. Zie ook: https://dmarc.org/who-is-using-dmarc/.
+
+Voor mailinglists bestaan oplossingen: 
+* https://dmarc.org/wiki/FAQ#Is_there_special_handling_required_to_receive_DMARC_email_from_mailing_lists.3F
+* Zie ook nog: "I may be misremembering, but the only incident I can remember (or maybe it’s the only big incident) is a couple of mailing lists were being sent to Gmail, and they were being junked. I’m not sure if all messages were being junked, or only 1%, but it sure felt like it was all of them.
+ Fortunately, Gmail’s system learns to override DMARC failures if you rescue them enough. The problem seemed to resolve itself eventually." (https://blogs.msdn.microsoft.com/tzink/2016/09/27/how-we-moved-microsoft-com-to-a-pquarantine-dmarc-record/ )
+
+En ook mailforwarding hoeft geen issue te zijn: 
+* https://dmarc.org/wiki/FAQ#My_users_often_forward_their_emails_to_another_mailbox.2C_how_do_I_keep_DMARC_valid.3F
 
 
