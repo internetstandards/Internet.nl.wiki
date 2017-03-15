@@ -1,8 +1,10 @@
 # Verbindingtest
 **1. Welke ISP's doen DNSSEC-validatie op hun resolvers?**
+
 XS4ALL en OnsBrabantNet/Edutel
 
 **2. Wat kan ik doen als mijn ISP geen DNSSEC-validatie doet?**
+
 https://twitter.com/internet_nl/status/694811159342505985
 
 **3. Lokale DNSSEC-validatie doen?**
@@ -53,6 +55,7 @@ Ja, ook dan belangrijk en bovendien met de volgende DNS-record eenvoudig in te s
 Voor meer detail zie: ["M3AAWG Protecting Parked Domains Best Common Practices (Updated December 2015)"](https://www.m3aawg.org/sites/default/files/m3aawg_parked_domains_bp-2015-12.pdf)
 
 **3. Kan een strikte DMARC-policy e-mails via mailinglists en forwarders stuk maken?**
+
 Ja, maar behoorlijk wat organisaties doen al p=reject of p=quarantaine zoals hostmaster.dk, google.com, microsoft.com, rabobank.nl, ing.nl etc. Zie ook: https://dmarc.org/who-is-using-dmarc/.
 
 Voor mailinglists bestaan oplossingen: 
