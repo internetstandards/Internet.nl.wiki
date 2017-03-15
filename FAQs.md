@@ -2,10 +2,10 @@
 **1. Welke ISP's doen DNSSEC-validatie op hun resolvers?**
 XS4ALL en OnsBrabantNet/Edutel
 
-**2. Wat kan ik doen als mijn ISP geen DNSSEC-validatie doet?
+**2. Wat kan ik doen als mijn ISP geen DNSSEC-validatie doet?**
 https://twitter.com/internet_nl/status/694811159342505985
 
-**3. Lokale DNSSEC-validatie doen?
+**3. Lokale DNSSEC-validatie doen?**
 Dit beschermt last mile. Opties:
 - DNSSECtrigger
 - Valibox
