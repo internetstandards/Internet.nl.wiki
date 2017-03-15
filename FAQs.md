@@ -22,3 +22,16 @@ en
 **1. Hoe kan het dat Internet.nl geen DKIM detecteert, terwijl ik wel een DKIM-record heb gepubliceerd?**
 
 Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet de DKIM-selector, maar een zogenaamde 'empty non-terminal' DNS-bevraging. Dat de Internet.nl-test een gepubliceerde DKIM-record niet ziet, kan worden veroorzaakt doordat de DNS-servers van de geteste domeinnaam zich niet houden aan de standaard [RFC2308](https://datatracker.ietf.org/doc/rfc2308/). De DNS-servers van de geteste domeinnaam antwoorden in dat geval abusievelijk NXDOMAIN op de 'empty-non-terminal' _domainkey.example.nl in plaats van het correcte NOERROR. Een achterliggende oorzaak kan zijn dat de software op de DNS-server niet geheel actueel is.
+
+**2. Ik mail die vanaf mijn domeinnaam. Zijn DMARC+DKIM+SPF dan wel belangrijk?
+Ja, ook dan belangrijk en bovendien met de volgende DNS-record eenvoudig in te stellen.
+
+_dmarc.[example].nl 	IN TXT 	"v=DMARC1; p=reject;"
+[example].nl		IN TXT 	"v=spf1 –all"
+*.[example].nl 		IN TXT 	"v=spf1 –all"
+*.[example].nl 		IN TXT 	"v=DKIM1; p="
+
+Voor meer detail zie: ["M3AAWG Protecting Parked Domains Best Common Practices (Updated December 2015)"](https://www.m3aawg.org/sites/default/files/m3aawg_parked_domains_bp-2015-12.pdf)
+
+
+
