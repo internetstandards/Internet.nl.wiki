@@ -27,10 +27,10 @@ Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet d
 
 Ja, ook dan belangrijk en bovendien met de volgende DNS-record eenvoudig in te stellen.
 
-_dmarc.[example].nl 	IN TXT 	"v=DMARC1; p=reject;"
-[example].nl		IN TXT 	"v=spf1 –all"
-*.[example].nl 		IN TXT 	"v=spf1 –all"
-*.[example].nl 		IN TXT 	"v=DKIM1; p="
+> _dmarc.[example].nl 	IN TXT 	"v=DMARC1; p=reject;"
+> [example].nl		IN TXT 	"v=spf1 –all"
+> *.[example].nl 		IN TXT 	"v=spf1 –all"
+> *.[example].nl 		IN TXT 	"v=DKIM1; p="
 
 Voor meer detail zie: ["M3AAWG Protecting Parked Domains Best Common Practices (Updated December 2015)"](https://www.m3aawg.org/sites/default/files/m3aawg_parked_domains_bp-2015-12.pdf)
 
