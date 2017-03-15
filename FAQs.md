@@ -1,5 +1,20 @@
 # Verbindingtest
-**1. Lala?**
+**1. Welke ISP's doen DNSSEC-validatie op hun resolvers?**
+XS4ALL en OnsBrabantNet/Edutel
+
+**2. Wat kan ik doen als mijn ISP geen DNSSEC-validatie doet?
+https://twitter.com/internet_nl/status/694811159342505985
+
+**3. Lokale DNSSEC-validatie doen?
+Dit beschermt last mile. Opties:
+- DNSSECtrigger
+- Valibox
+- Turris Omnia
+- Draytek-modem: https://mobile.twitter.com/erikenl/status/789338877416837120
+- Pi-hole core
+- Browser plugin
+- Eigen resolver
+- Andere software?
 
 # Websitetest
 **1. Hoeveel nameservers moeten een werkend IPv6-adres hebben?**
