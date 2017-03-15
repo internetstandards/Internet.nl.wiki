@@ -23,7 +23,7 @@ en
 
 Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet de DKIM-selector, maar een zogenaamde 'empty non-terminal' DNS-bevraging. Dat de Internet.nl-test een gepubliceerde DKIM-record niet ziet, kan worden veroorzaakt doordat de DNS-servers van de geteste domeinnaam zich niet houden aan de standaard [RFC2308](https://datatracker.ietf.org/doc/rfc2308/). De DNS-servers van de geteste domeinnaam antwoorden in dat geval abusievelijk NXDOMAIN op de 'empty-non-terminal' _domainkey.example.nl in plaats van het correcte NOERROR. Een achterliggende oorzaak kan zijn dat de software op de DNS-server niet geheel actueel is.
 
-**2. Ik mail die vanaf mijn domeinnaam. Zijn DMARC+DKIM+SPF dan wel belangrijk?
+**2. Ik mail die vanaf mijn domeinnaam. Zijn DMARC+DKIM+SPF dan wel belangrijk?**
 
 Ja, ook dan belangrijk en bovendien met de volgende DNS-record eenvoudig in te stellen.
 
