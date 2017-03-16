@@ -35,10 +35,13 @@ en
 
 > (1) http://www.example.nl --> (2) https://www.example.nl
 
+**3. Waarom wordt 'client-initiated renegotiation' afgekeurd in de HTTPS/TLS-testonderdeel?
+
+
 # E-mailtest
 **1. Hoe kan het dat Internet.nl geen DKIM detecteert, terwijl ik wel een DKIM-record heb gepubliceerd?**
 
-Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet de DKIM-selector, maar een zogenaamde 'empty non-terminal' DNS-bevraging. Dat de Internet.nl-test een gepubliceerde DKIM-record niet ziet, kan worden veroorzaakt doordat de DNS-servers van de geteste domeinnaam zich niet houden aan de standaard [RFC2308](https://datatracker.ietf.org/doc/rfc2308/). De DNS-servers van de geteste domeinnaam antwoorden in dat geval abusievelijk NXDOMAIN op de 'empty-non-terminal' _domainkey.example.nl in plaats van het correcte NOERROR. Een achterliggende oorzaak kan zijn dat de software op de DNS-server niet geheel actueel is.
+Voor het testen van het DKIM-record in de e-mailtest gebruikt Internet.nl niet de DKIM-selector, maar een zogenaamde 'empty non-terminal' DNS-bevraging. Dat de Internet.nl-test een gepubliceerde DKIM-record niet ziet, kan worden veroorzaakt doordat de DNS-servers van de geteste domeinnaam zich niet houden aan de standaard [RFC2308](https://datatracker.ietf.org/doc/rfc2308/). De DNS-servers van de geteste domeinnaam antwoorden in dat geval abusievelijk NXDOMAIN op de 'empty-non-terminal' _domainkey.example.nl (dus zonder de voor ons onbekende DKIM-selectorwaarde ervoor) in plaats van het correcte NOERROR. Een achterliggende oorzaak kan zijn dat de software op de DNS-server niet geheel actueel is.
 
 **2. Ik mail die vanaf mijn domeinnaam. Zijn DMARC+DKIM+SPF dan wel belangrijk?**
 
