@@ -7,13 +7,13 @@
 7. Vanessa houdt een overzicht bij van ontvangen en beantwoorde vragen, en verstuurt iedere maand (begin) een update naar het team (Bart, Jelle, Dennis).
 8. Iedereen gebruikt een handtekening zoals volgt:
 
-`-- `
-`Met vriendelijke groet,`
+-- 
+Met vriendelijke groet,
 
-`Voornaam Achternaam`
+Voornaam Achternaam
 
-`Vraagbaak Internet.nl`
-`Platform Internetstandaarden`
-`[w]  www.internet.nl`
-`[e]  vraag@internet.nl`
-`[tw] @internet_nl`
+Vraagbaak Internet.nl
+Platform Internetstandaarden
+[w]  www.internet.nl
+[e]  vraag@internet.nl
+[tw] @internet_nl
