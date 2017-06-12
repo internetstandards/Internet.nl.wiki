@@ -5,4 +5,16 @@
 5. Na het beantwoorden van een vraag, past Dennis het label aan; paars label met de tekst "Dennis Beantwoord".
 6. Dennis controleert regelmatig de inbox en beantwoord de voor hem openstaande vragen. 
 7. Vanessa houdt een overzicht bij van ontvangen en beantwoorde vragen, en verstuurt iedere maand (begin) een update naar het team (Bart, Jelle, Dennis).
+8. Iedereen gebruikt een handtekening zoals volgt:
+
+> -- 
+Met vriendelijke groet,
+
+Voornaam Achternaam
+
+Vraagbaak Internet.nl
+Platform Internetstandaarden
+[w]  www.internet.nl
+[e]  vraag@internet.nl
+[tw] @internet_nl
 
