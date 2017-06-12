@@ -8,13 +8,12 @@
 8. Iedereen gebruikt een handtekening zoals volgt:
 
 > -- 
-Met vriendelijke groet,
-
-Voornaam Achternaam
-
-Vraagbaak Internet.nl
-Platform Internetstandaarden
-[w]  www.internet.nl
-[e]  vraag@internet.nl
-[tw] @internet_nl
-
+> Met vriendelijke groet,
+> 
+> Voornaam Achternaam
+> 
+> Vraagbaak Internet.nl
+> Platform Internetstandaarden
+> [w]  www.internet.nl
+> [e]  vraag@internet.nl
+> [tw] @internet_nl
