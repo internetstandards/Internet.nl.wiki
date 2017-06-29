@@ -5,7 +5,7 @@
 
 "Since its first launch in april 2014 #tests were executed on Internet.nl. More than 50% of the retested websites show an improvement. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards." says Gerben Klein Baltink, chair of the Internet Standards Platform.
 
-The website Internet.nl is an initiative of the Dutch Internet Standards Platform. In this platform the several partners from the internet community and the Dutch government collaborate. [Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is responsible for the technical implementation of the Internet.nl website. The redesign was done by [Paul van Buuren](https://wbvb.nl/) en Jules Ernst (https://www.200ok.nl/). 
+The website Internet.nl is an initiative of the Dutch Internet Standards Platform. In this platform the several partners from the internet community and the Dutch government collaborate. [Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is responsible for the technical implementation of the Internet.nl website. The redesign was done by [Paul van Buuren](https://wbvb.nl/) en [Jules Ernst](https://www.200ok.nl/). 
 
 ## Release notes
 
