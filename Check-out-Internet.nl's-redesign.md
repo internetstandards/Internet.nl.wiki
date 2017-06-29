@@ -3,7 +3,7 @@
 
 **Today the Internet Standards Platform launches a fully redesigned Internet.nl. The new test website contains comprehensive explanations for every test. The redesign makes the website better accessbile on mobile devices and for users with disabilities.**
 
-"Since its first launch in april 2015 over 300.000 tests were executed on Internet.nl. More than 50% of the retested websites show improvements. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards." says Gerben Klein Baltink, chair of the Internet Standards Platform.
+"Since its first launch in april 2015 over 300.000 tests were executed on Internet.nl. More than 50% of the retested websites show improvements. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards.", says Gerben Klein Baltink, chair of the Internet Standards Platform.
 
 The website Internet.nl is an initiative of the Dutch Internet Standards Platform. In this platform the several partners from the internet community and the Dutch government collaborate to push the adoption of modern Internet Standards like IPv6, DNSSEC, HTTPS, DMARC, STARTTLS and DANE. 
 
