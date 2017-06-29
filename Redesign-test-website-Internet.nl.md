@@ -1,4 +1,4 @@
-# Redesigned test website Internet.nl
+# Redesign test website Internet.nl
 #date
 
 **Today the Internet Standards Platform launches a fully redesigned Internet.nl. The new test website contains comprehensive explanations for every test. The redesign makes the website better accessbile on mobile devices and for users with disabilities.**
