@@ -1,0 +1,25 @@
+#date
+
+The Internet Standards Platform launches a fully redesigned Internet.nl. The new test website contains comprehensive explanations for every test. The redesign makes the website better accessbile on mobile devices and for users with disabilities. 
+
+"Since its first launch in april 2014 #tests were executed on Internet.nl. More than 50% of the retested websites show an improvement. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards."
+
+The website Internet.nl is an initiative of the Dutch Internet Standards Platform. In this platform the below partners from the internet community and the Dutch government collaborate. Open Netlabs / NLnet Labs is responsible for the technical implementation of the Internet.nl website. The redesign was done by [Paul van Buuren](https://wbvb.nl/) en Jules Ernst (https://www.200ok.nl/). 
+
+Release notes:
+
+- Web redesing features:
+  - Site is more easily accessible by users with disabilities;
+  - Site is designed to be accessed by mobile devices;
+  - Tests' details reworked:
+    - Grouped under sections;
+    - Test explanation for every test;
+    - Compact technical details for all servers in a test.
+  - Link to rerun the same test from the results' page;
+  - Aside boxes in the results' page:
+    - Immediately run suggested tests or start new tests;
+    - Follow links to suggested test websites for further testing.
+- New: We require at least 2 IPv6-enabled nameservers for full score on the IPv6 test.
+- Bugfixes:
+  - Partial IPv6 connectivity was falsely reported as good result (only visually, the score was correct);
+  - Multiple SPF records were not resulting in error.
