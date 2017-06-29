@@ -3,7 +3,7 @@
 
 **Today the Internet Standards Platform launches a fully redesigned Internet.nl. The new test website contains comprehensive explanations for every test. The redesign makes the website better accessbile on mobile devices and for users with disabilities.**
 
-"Since its first launch in april 2015 over 300.000 tests were executed on Internet.nl. More than 50% of the retested websites show improvements. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards.", says Gerben Klein Baltink, chair of the Internet Standards Platform.
+"Since its first launch in april 2015 over 300.000 tests were executed on Internet.nl. More than 50% of the retested websites show improvements. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards.", says Gerben Klein Baltink, chair of the Dutch Internet Standards Platform.
 
 Internet.nl helps users to check whether their internet is up to date. Do your website, email and internet connection use modern and reliable internet standards? And if they don’t, what can you do about it?
 
