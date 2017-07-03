@@ -14,5 +14,21 @@ Internet.nl is een initiatief van Platform Internetstandaarden dat de adoptie va
 
 ---
 
+## Release notes (Engels)
 
+- Web redesing features:
+  - Site is more easily accessible by users with disabilities;
+  - Site is designed to be accessed by mobile devices;
+  - Tests' details reworked:
+    - Grouped under sections;
+    - Test explanation for every test;
+    - Compact technical details for all servers in a test.
+  - Link to rerun the same test from the results' page;
+  - Aside boxes in the results' page:
+    - Immediately run suggested tests or start new tests;
+    - Follow links to suggested test websites for further testing.
+- New: We require at least 2 IPv6-enabled nameservers for full score on the IPv6 test.
+- Bugfixes:
+  - Partial IPv6 connectivity was falsely reported as good result (only visually, the score was correct);
+  - Multiple SPF records were not resulting in error.
 
