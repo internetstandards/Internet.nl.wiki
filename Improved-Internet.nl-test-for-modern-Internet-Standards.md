@@ -9,8 +9,7 @@ Internet.nl helps users to check whether their internet is up to date. Do your w
 
 Internet.nl is an initiative of the Dutch Internet Standards Platform that pushes the adoption of modern Internet Standards like IPv6, DNSSEC, HTTPS, DMARC, STARTTLS and DANE. In this platform the following partners from the internet community and the Dutch government collaborate: [DHPA](https://dhpa.nl/), [ECP](https://ecp.nl/), [Forum Standaardisatie](https://forumstandaardisatie.nl/), [Internet Society internationaal](https://internetsociety.org/), [Internet Society Nederland](https://isoc.nl/), [ISPConnect](https://ispconnect.nl/), [Ministerie van Economische Zaken](https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken), [NCSC](https://ncsc.nl/), [NLnet](https://nlnet.nl/), [NLnet Labs](https://nlnetlabs.nl/), [RIPE NCC](https://ripe.net/), [SIDN](https://sidn.nl/) and [SURFnet](https://surfnet.nl/). 
 
-[Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is responsible for the technical implementation of the Internet.nl website. The new layout is designed by [Paul van Buuren](https://wbvb.nl/) and [Jules Ernst](https://www.200ok.nl/). [Dennis Baaten](https://www.baaten.com/) and Bart Knubben (Forum Standaardisatie) are responsible for content editing.
-
+[Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is responsible for the technical implementation of the Internet.nl website. The new layout is designed by [WBVB](https://wbvb.nl/) and [200OK](https://www.200ok.nl/).
 ---
 ## Release notes
 
