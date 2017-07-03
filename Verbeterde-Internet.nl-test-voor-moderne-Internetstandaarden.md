@@ -4,7 +4,7 @@
 
 Vandaag lanceert Platform Internetstandaarden de nieuw ontworpen [Internet.nl](https://internet.nl)-testwebsite. De uitgebreide uitleg op de verbeterde testwebsite geeft gebruikers meer ondersteuning om aan moderne internetstandaarden te voldoen. Het herontwerp maakt de website beter toegankelijk op mobiele apparaten en voor gebruikers met een visuele beperking.
 
-*"Sinds de eerste lancering in april 2015 zijn er meer dan 300.000 testen uitgevoerd op Internet.nl. Meer dan 50% van de opnieuw geteste websites laten verbeteringen zien. We hopen dat de nieuwe, verbeterde versie van Internet.nl bezoekers nog beter zal ondersteunen bij het testen, eisen en verkrijgen van moderne, veilige Internetstandaarden"*, aldus Gerben Klein Baltink, voorzitter van Platform Internetstandaarden.
+*"Sinds de eerste lancering in april 2015 zijn er meer dan 300.000 testen uitgevoerd op Internet.nl. Meer dan 50% van de opnieuw geteste websites laten verbeteringen zien. We hopen dat de nieuwe, verbeterde versie van Internet.nl bezoekers nog beter zal ondersteunen bij het testen, eisen en toepassen van moderne, veilige Internetstandaarden"*, aldus Gerben Klein Baltink, voorzitter van Platform Internetstandaarden.
 
 Internet.nl helpt gebruikers om te testen of hun internet up-to-date is. Gebruiken jouw website, e-mail en internetverbinding wel moderne, betrouwbare Internetstandaarden? En, als dat niet zo is, wat kun je daar aan doen?
 
