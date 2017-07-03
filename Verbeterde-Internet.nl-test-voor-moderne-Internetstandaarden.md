@@ -1,4 +1,4 @@
-# Verbeterde Internet.nl-test voor moderne Internstandaarden
+# Verbeterde Internet.nl-test voor moderne Internetstandaarden
 
 #launchdate
 
