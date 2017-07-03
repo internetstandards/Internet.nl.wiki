@@ -1,7 +1,7 @@
 # Redesign of Internet.nl test for modern Internet Standards
 #launchdate
 
-**Today the Internet Standards Platform launches a fully redesigned [Internet.nl](https://internet.nl/). The redesign makes the website better accessible on mobile devices and for users with disabilities. The new test website provides more guidance to users with comprehensive explanations for every test.**
+Today the Internet Standards Platform launches a fully redesigned [Internet.nl](https://internet.nl/). The redesign makes the website better accessible on mobile devices and for users with disabilities. The new test website provides more guidance to users with comprehensive explanations for every test.
 
 "Since its first launch in april 2015 over 300.000 tests were executed on Internet.nl. More than 50% of the retested websites show improvements. We hope the improved Internet.nl will be even more helpful for people to test, require and get modern, secure Internet Standards.", says Gerben Klein Baltink, chair of the Dutch Internet Standards Platform.
 
