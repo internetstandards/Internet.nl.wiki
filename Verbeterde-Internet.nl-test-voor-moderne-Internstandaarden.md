@@ -11,7 +11,7 @@ Internet.nl helpt gebruikers om te testen of hun internet up-to-date is. Gebruik
 Internet.nl is een initiatief van Platform Internetstandaarden dat de adoptie van moderne Internetstandaarden, zoals IPv6, DNSSEC, HTTPS, DMARC, STARTTLS en DANE, stimuleert. In het platform werken de volgende partijen uit de internetgemeenschap en Nederlandse overheid samen: [DHPA](https://dhpa.nl/), [ECP](https://ecp.nl/), [Forum Standaardisatie](https://forumstandaardisatie.nl/), [Internet Society internationaal](https://internetsociety.org/), [Internet Society Nederland](https://isoc.nl/), [ISPConnect](https://ispconnect.nl/), [Ministerie van Economische Zaken](https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken), [NCSC](https://ncsc.nl/), [NLnet](https://nlnet.nl/), [NLnet Labs](https://nlnetlabs.nl/), [RIPE NCC](https://ripe.net/), [SIDN](https://sidn.nl/) en [SURFnet](https://surfnet.nl/). 
 
 
-[Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is verantwoordelijk voor de technische implementatie van de Internet.nl-website. Het herontwerp is ontwikkeld door WBVB en 200OK. 
+[Open Netlabs](https://www.opennetlabs.com/) / NLnet Labs is verantwoordelijk voor de technische implementatie van de Internet.nl-website. Het herontwerp is ontwikkeld door [WBVB](https://wbvb.nl/) en [200OK](https://www.200ok.nl/). 
 ---
 
 
