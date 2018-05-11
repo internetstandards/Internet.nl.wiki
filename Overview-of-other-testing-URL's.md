@@ -15,6 +15,7 @@ Web - HTTPS:
 
 Web - Overig:
 * [Securityheaders.io](https://securityheaders.io/)
+* [Mozilla Observatory](https://observatory.mozilla.org/)
 
 Mail - IPv6:
 * [IP6.nl](https://ip6.nl/)
